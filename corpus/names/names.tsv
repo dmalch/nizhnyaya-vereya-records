@@ -90,7 +90,6 @@ sex	name	bases	canonical	source	note
 	Чяда			ignore	
 	Чядай			ignore	
 	Шиндяпа			ignore	
-	Шумила			ignore	
 	Яким		Яким	legacy	
 	Ямка			ignore	
 F	Агарь			ignore	
@@ -347,6 +346,7 @@ M	Еким	Иаким		legacy
 M	Елеазар	Елизар		legacy	
 M	Елевферий	Елеферий		legacy	
 M	Елеферий			legacy	
+M	Елиазар	Елизар		ист. написание (Дмитриевы Горы МК 1906)	
 M	Елизар			legacy	
 M	Елис			legacy	
 M	Елиссей	Елисей		legacy	
@@ -573,6 +573,7 @@ M	Северьян			legacy
 M	Севостьян	Севастьян		legacy	
 M	Селиван			legacy	
 M	Селиверст	Сильвестр		legacy	
+M	Селиверстр	Сильвестр		ист. написание (Дмитриевы Горы МК 1907)	
 M	Селивёрст	Сильвестр		legacy	
 M	Селифан	Селиван		legacy	
 M	Семен	Семён	Семен	legacy	
@@ -647,6 +648,7 @@ M	Харламий	Харлампий		legacy
 M	Харламп	Харлампий		legacy	
 M	Харлампий			legacy	
 M	Христафор	Христофор		legacy	
+M	Шумила			editor	некалендарное имя, не прозвище (решение владельца 01.12.2026)
 M	Эллий			legacy	
 M	Эммануил			legacy	
 M	Эпиктет			legacy	

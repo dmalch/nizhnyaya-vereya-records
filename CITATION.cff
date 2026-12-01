@@ -1,0 +1,12 @@
+# Как цитировать этот репозиторий; GitHub показывает его кнопкой «Cite this repository».
+cff-version: 1.2.0
+message: "Цитируя запись, указывайте архивный шифр и лист: ссылка на репозиторий не заменяет ссылку на источник."
+type: dataset
+title: "Метрические книги и ревизии села Нижняя Верея"
+authors:
+  - name: "dmalch"
+version: "1da8f9b39"
+date-released: "2026-12-01"
+license: CC-BY-4.0
+repository-code: "https://github.com/dmalch/nizhnyaya-vereya-records"
+url: "https://dmalch.github.io/nizhnyaya-vereya-records/"

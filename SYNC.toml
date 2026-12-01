@@ -1,13 +1,15 @@
 # Последняя выгрузка из рабочего репозитория; files — всё, что вправе лежать в этом дереве.
 schema = 1
-source_commit = "a8e9dfba1765b822869fc01ddbaf5e448d55a311"
-made_at = "2026-11-27T13:07:21+00:00"
-verso_tag = "v0.1.53"
-verso_commit = "452cd166f2a1a26f0882b73a9bf203310d5b66fe"
+source_commit = "1da8f9b3914c70a57687e5e76dd5e556eb1e5fdb"
+made_at = "2026-12-01T16:21:35+00:00"
+verso_tag = "v0.1.60"
+verso_commit = "a7b7f534133449ae97b5025ae94ebcf0a7ebc07e"
 dsl_files = 92
 files = [
   ".github/workflows/ci.yml",
   ".gitignore",
+  "CITATION.cff",
+  "CONTRIBUTING.md",
   "LICENSE",
   "Makefile",
   "README.md",
@@ -112,6 +114,16 @@ files = [
   "Нижняя Верея/1925/nizhnyaya_vereya_births_1925.py",
   "Нижняя Верея/1925/nizhnyaya_vereya_deaths_1925.py",
   "Нижняя Верея/1925/nizhnyaya_vereya_marriages_1925.py",
+  "Нижняя Верея/docs/README.md",
+  "Нижняя Верея/docs/archives.md",
+  "Нижняя Верея/docs/clergy.md",
+  "Нижняя Верея/docs/glossary.md",
+  "Нижняя Верея/docs/history.md",
+  "Нижняя Верея/docs/landowners.md",
+  "Нижняя Верея/docs/literature.md",
+  "Нижняя Верея/docs/naming.md",
+  "Нижняя Верея/docs/places.md",
+  "Нижняя Верея/docs/timeline.md",
   "Нижняя Верея/unreviewed_on_geni.tsv",
   "Нижняя Верея/village.toml",
 ]
