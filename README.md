@@ -20,6 +20,7 @@
 - [Литература](Нижняя%20Верея/docs/literature.md)
 - [Хронология](Нижняя%20Верея/docs/timeline.md)
 - [Словарь](Нижняя%20Верея/docs/glossary.md)
+- [Карты](Нижняя%20Верея/docs/maps.md)
 
 ## Источники
 
@@ -44,7 +45,7 @@
 Нужны Python 3.14 и, лучше, [uv](https://docs.astral.sh/uv/).
 
 ```bash
-make bootstrap   # .venv и verso v0.1.60
+make bootstrap   # .venv и verso v0.1.61
 make check       # линтер DSL и выгрузка записей в JSON (records/)
 ```
 

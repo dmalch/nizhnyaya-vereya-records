@@ -5,8 +5,8 @@ type: dataset
 title: "Метрические книги и ревизии села Нижняя Верея"
 authors:
   - name: "dmalch"
-version: "1da8f9b39"
-date-released: "2026-12-01"
+version: "287a8f02e"
+date-released: "2026-12-02"
 license: CC-BY-4.0
 repository-code: "https://github.com/dmalch/nizhnyaya-vereya-records"
 url: "https://dmalch.github.io/nizhnyaya-vereya-records/"

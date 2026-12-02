@@ -6,12 +6,17 @@ nizhnyaya_vereya_births_1909 = birth_records(
     "ЦАНО", "2800", "1", "14", "Нижняя Верея", "Николаевская",
     1909,
     *page("231об-232",
+          *birth_month(Month.JANUARY,
                        birth(1, Gender.MALE, 8, 9,
                              child=person("Николай"),
                              father=person("Алексей", "Феодоров", last_name_orig="Гусев"),
                              mother=person("Евдокия", "Федорова"),
                              god_parent1=person("Василий", "Феодоров", last_name_orig="Гусев", status=PEASANT_SON),
-                             god_parent2=person("Параскева", "Пимонова", last_name_orig="Макарова")),
+                             god_parent2=person("Параскева", "Пимонова", last_name_orig="Макарова"),
+                             comment="месяц в записи не указан; январь выведен по месту в книге, а не прочитан: "
+                                     "первый разворот рождений 1909 г., рождения 1908 г. кончаются на л. 216, "
+                                     "браки 1909 г. начинаются 9 января на л. 255об"),
+                       ),
           ),
     *page("237об-238",
           *birth_month(Month.JUNE,
