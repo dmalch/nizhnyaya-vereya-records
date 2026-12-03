@@ -1,9 +1,9 @@
 # Последняя выгрузка из рабочего репозитория; files — всё, что вправе лежать в этом дереве.
 schema = 1
-source_commit = "8259a98a2ca7749fdf761a0c2d28e6802b308922"
-made_at = "2026-12-03T09:23:13+00:00"
-verso_tag = "v0.1.61"
-verso_commit = "afaf9572566258fa342c756e10c32555159946a6"
+source_commit = "66d260c4c93da08b2205361c572d82e17c94f705"
+made_at = "2026-12-03T12:14:01+00:00"
+verso_tag = "v0.1.62"
+verso_commit = "74f7aec19efb49b83c999aa67e1a6163ecde6cb1"
 dsl_files = 92
 files = [
   ".github/workflows/ci.yml",
