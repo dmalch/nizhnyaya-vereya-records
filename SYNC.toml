@@ -1,7 +1,7 @@
 # Последняя выгрузка из рабочего репозитория; files — всё, что вправе лежать в этом дереве.
 schema = 1
-source_commit = "2f1a789d5233d82049e4821ca8eae1e48670bde9"
-made_at = "2026-12-02T20:15:19+00:00"
+source_commit = "8259a98a2ca7749fdf761a0c2d28e6802b308922"
+made_at = "2026-12-03T09:23:13+00:00"
 verso_tag = "v0.1.61"
 verso_commit = "afaf9572566258fa342c756e10c32555159946a6"
 dsl_files = 92
