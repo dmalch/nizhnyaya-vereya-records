@@ -13,7 +13,7 @@ nizhnyaya_vereya_marriages_1914 = marriage_records(
                                    witness1=person("Александр", "Алексеев", last_name_orig="Макаров"),
                                    witness2=person("Петр", "Алексеев", last_name_orig="Макаров"),
                                    witness3=person("Михаил", "Петров", last_name_orig="Калинин"),
-                                   witness4=person("Сергей", "Алексеев", last_name_orig="Макаров")),
+                                   witness4=person("Сергей", "Алексеев", last_name_orig="Макаров"), reviewed=False),
                           ),
           ),
     *page("466об-467",
@@ -24,7 +24,7 @@ nizhnyaya_vereya_marriages_1914 = marriage_records(
                                    witness1=person("Алексей", "Максимов", last_name_orig="Гаврилов", residence="Тамболес"),
                                    witness2=person("Андрей", "Семенов", last_name_orig="Гребнев", residence="Тамболес"),
                                    witness3=person("Петр", "Иосифов", last_name_orig="Ладугин"),
-                                   witness4=person("Николай", "Минеев", last_name_orig="Фролов")),
+                                   witness4=person("Николай", "Минеев", last_name_orig="Фролов"), reviewed=False),
                           ),
           ),
     defaults=RecordDefaults(

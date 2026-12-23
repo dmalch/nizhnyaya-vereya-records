@@ -6,3 +6,347 @@
 1857/nizhnyaya_vereya_census_1857.py	ce1f83608fcc3ff2	household 17, л. 717об-718
 1857/nizhnyaya_vereya_census_1857.py	3a600f2f9e35d51c	household 18, л. 717об-718
 1857/nizhnyaya_vereya_census_1857.py	40573778aa03b87a	household 35, л. 727об-729
+1892/nizhnyaya_vereya_births_1892.py	3e2683a7543cce7b	birth 1 ж, л. 1
+1892/nizhnyaya_vereya_births_1892.py	820f36ccfd44aa74	birth 2 ж, л. 2
+1892/nizhnyaya_vereya_births_1892.py	3207ad05ed5ecd8b	birth 3 м, л. 2
+1892/nizhnyaya_vereya_births_1892.py	e02dabd7d58e796c	birth 4 м, л. 2об
+1892/nizhnyaya_vereya_births_1892.py	33e2c35583ee1646	birth 5 м, л. 2об
+1892/nizhnyaya_vereya_births_1892.py	9297a8ce526485cd	birth 6 ж, л. 29об
+1893/nizhnyaya_vereya_births_1893.py	be6fb19302902502	birth 1 м, л. 2об
+1893/nizhnyaya_vereya_births_1893.py	13bf518512ee0514	birth 2 ж, л. 3об
+1893/nizhnyaya_vereya_births_1893.py	1a5ff6d82f778f2a	birth 3 ж, л. 3об
+1893/nizhnyaya_vereya_births_1893.py	c2923e0e3a41a975	birth 4 ж, л. 3об
+1893/nizhnyaya_vereya_births_1893.py	d7dbc90d0769bbc5	birth 5 ж, л. 4об
+1893/nizhnyaya_vereya_births_1893.py	6918a9dda819684b	christening 6 ж, л. 5
+1894/nizhnyaya_vereya_births_1894.py	aa38f2c9eb5dd132	birth 1 м, л. 6
+1894/nizhnyaya_vereya_births_1894.py	26a112248276c426	birth 2 ж, л. 6об
+1895/nizhnyaya_vereya_births_1895.py	4d187b262a5b74be	birth 1 ж, л. 7
+1895/nizhnyaya_vereya_births_1895.py	d34d1d1b2de8ec2a	birth 2 ж, л. 7об
+1895/nizhnyaya_vereya_births_1895.py	638f4e0cad02e3c5	birth 3 ж, л. 7об
+1895/nizhnyaya_vereya_births_1895.py	11232e6be684f590	birth 4 ж, л. 7об
+1895/nizhnyaya_vereya_births_1895.py	395df7c8878d18a7	birth 5 м, л. 7об
+1895/nizhnyaya_vereya_births_1895.py	487b9468db74a064	birth 6 ж, л. 7об
+1895/nizhnyaya_vereya_births_1895.py	9b79ae8cb3fbfddf	birth 7 м, л. 7об
+1895/nizhnyaya_vereya_births_1895.py	b8780e8d3a4f991b	christening 8 ж, л. 8об
+1895/nizhnyaya_vereya_births_1895.py	444027adeecfdd47	birth 9 ж, л. 8об
+1896/nizhnyaya_vereya_births_1896.py	dd6efeeed6c7bdbe	birth 1 м, л. 9об
+1896/nizhnyaya_vereya_births_1896.py	4317ccca39e84078	birth 2 ж, л. 10
+1896/nizhnyaya_vereya_births_1896.py	481b31090a8186d8	birth 3 м, л. 10
+1896/nizhnyaya_vereya_births_1896.py	d2cf57a341e15846	birth 4 ж, л. 10об
+1896/nizhnyaya_vereya_births_1896.py	638c5650177d8208	birth 5 ж, л. 10об
+1897/nizhnyaya_vereya_births_1897.py	29bff19faf69acef	christening 1 ж, л. 12
+1897/nizhnyaya_vereya_births_1897.py	a6f403d4b149905f	birth 2 м, л. 13об
+1897/nizhnyaya_vereya_births_1897.py	16badad4ad69ba60	birth 3 м, л. 13об
+1897/nizhnyaya_vereya_births_1897.py	7b9597bd7dd88ee3	birth 4 ж, л. 14
+1897/nizhnyaya_vereya_births_1897.py	cce962bc9968b915	birth 5 ж, л. 14
+1897/nizhnyaya_vereya_births_1897.py	f49f212e8acac3eb	birth 6 ж, л. 14
+1897/nizhnyaya_vereya_census_1897.py	6f23849cf8cb8921	household 1, л. 88-89
+1897/nizhnyaya_vereya_census_1897.py	648a4352b2c2918b	household 2, л. 90-91, 92об-93
+1897/nizhnyaya_vereya_census_1897.py	e8d111b6261940dc	household 3, л. 98-99
+1897/nizhnyaya_vereya_census_1897.py	b300ff7f27f8a10b	household 4, л. 118-119
+1897/nizhnyaya_vereya_census_1897.py	88035fe1ab7b4059	household 5, л. 120-121, 122об–123
+1897/nizhnyaya_vereya_census_1897.py	acc1778f437f21a6	household 6, л. 124-125
+1897/nizhnyaya_vereya_census_1897.py	1e2a10742ff603fd	household 7, л. 150-151
+1897/nizhnyaya_vereya_census_1897.py	ccfe6ccd1cdcffd0	household 8, л. 160-161
+1897/nizhnyaya_vereya_census_1897.py	d7ae473d551f4ef5	household 9, л. 170-171
+1897/nizhnyaya_vereya_census_1897.py	db7ef1012c1d854a	household 10, л. 196-197
+1897/nizhnyaya_vereya_census_1897.py	5df5feeb90efca15	household 11, л. 212-213
+1897/nizhnyaya_vereya_census_1897.py	1e16724051fb4943	household 12, л. 214-215
+1897/nizhnyaya_vereya_census_1897.py	1e62abdcfd27328a	household 13, л. 246-247
+1897/nizhnyaya_vereya_census_1897.py	7d17f75b58026ccf	household 14, л. 268об–269
+1897/nizhnyaya_vereya_census_1897.py	6caa5041cc553b79	household 15, л. 276-277
+1897/nizhnyaya_vereya_census_1897.py	0245d9ba37b24da8	household 16, л. 290-291
+1897/nizhnyaya_vereya_census_1897.py	f9aa89745d92c628	household 17, л. 292-293, 294об–295
+1897/nizhnyaya_vereya_census_1897.py	ddb5f1da3d674daa	household 18, л. 320-321
+1898/nizhnyaya_vereya_births_1898.py	e585e4f86a557342	birth 1 ж, л. 15
+1898/nizhnyaya_vereya_births_1898.py	145f9170386beb17	birth 2 м, л. 15об
+1898/nizhnyaya_vereya_births_1898.py	b18260987e6d2524	birth 3 м, л. 15об
+1898/nizhnyaya_vereya_births_1898.py	ac56fcdae1abf6bc	birth 4 ж, л. 16
+1899/nizhnyaya_vereya_births_1899.py	971e5e37becf7cc1	birth 1 ж, л. 16
+1899/nizhnyaya_vereya_births_1899.py	4475daa9d1478184	birth 2 м, л. 17
+1899/nizhnyaya_vereya_births_1899.py	6e4607f786102624	birth 3 ж, л. 17
+1899/nizhnyaya_vereya_births_1899.py	fa4475055afa676f	birth 4 м, л. 18
+1899/nizhnyaya_vereya_births_1899.py	fa3c08ffc9709066	birth 5 м, л. 18об
+1899/nizhnyaya_vereya_births_1899.py	9488b33c3098f671	birth 6 ж, л. 18об
+1899/nizhnyaya_vereya_births_1899.py	db3d95979849af71	birth 7 ж, л. 18об
+1899/nizhnyaya_vereya_births_1899.py	5934877f04379b12	birth 8 м, л. 19
+1900/nizhnyaya_vereya_births_1900.py	db6c979a1419174c	christening 1 м, л. 19об
+1900/nizhnyaya_vereya_births_1900.py	955fb5864dcc5773	birth 2 м, л. 19об
+1900/nizhnyaya_vereya_births_1900.py	fab267ffd67f2107	birth 3 м, л. 20
+1900/nizhnyaya_vereya_births_1900.py	267d15dddef70263	birth 4 м, л. 20
+1900/nizhnyaya_vereya_births_1900.py	59139bd5b8debbf0	birth 5 ж, л. 20об
+1900/nizhnyaya_vereya_births_1900.py	c5f453349fc7c819	birth 6 ж, л. 20об
+1900/nizhnyaya_vereya_births_1900.py	4db40f83b2fec083	birth 7 м, л. 21
+1901/nizhnyaya_vereya_births_1901.py	4317c647f425fad7	birth 1 м, л. 21об
+1901/nizhnyaya_vereya_births_1901.py	74d4ccb32cf72293	birth 2 ж, л. 23
+1901/nizhnyaya_vereya_births_1901.py	5cd39fe512cfa35c	birth 3 м, л. 23об
+1901/nizhnyaya_vereya_births_1901.py	3f7de8eaa59f5a07	birth 4 м, л. 23об
+1901/nizhnyaya_vereya_births_1901.py	0a3852374c7b77bb	birth 5 м, л. 23об
+1901/nizhnyaya_vereya_births_1901.py	46aeec70a35cf671	birth 6 ж, л. 23об
+1901/nizhnyaya_vereya_births_1901.py	c5f309850bb1c4c6	birth 7 ж, л. 24
+1901/nizhnyaya_vereya_births_1901.py	1a282fb87438efa3	birth 8 м, л. 24об
+1904/nizhnyaya_vereya_births_1904.py	e65bd3ed76f806f0	birth 1 ж, л. 30об
+1904/nizhnyaya_vereya_births_1904.py	077b883b045f3b32	birth 2 ж, л. 32об-33
+1904/nizhnyaya_vereya_births_1904.py	e9bc9f33b26fbba4	birth 3 ж, л. 34об-35
+1904/nizhnyaya_vereya_births_1904.py	373ef2e2b7f6b72a	birth 4 ж, л. 35об-36
+1904/nizhnyaya_vereya_births_1904.py	35c77f82cc0e5cab	birth 5 м, л. 36об-37
+1904/nizhnyaya_vereya_births_1904.py	9dc3e3f603567a08	birth 6 м, л. 39об-40
+1904/nizhnyaya_vereya_births_1904.py	c845a54425496c66	birth 7 ж, л. 40об-41
+1904/nizhnyaya_vereya_births_1904.py	dc0ca9e741efa8fb	birth 8 м, л. 43об-43а
+1904/nizhnyaya_vereya_deaths_1904.py	05aa469e81774cad	death 1 м, л. 55об
+1904/nizhnyaya_vereya_deaths_1904.py	b4bd17ec9976b0fa	death 2 ж, л. 59об
+1904/nizhnyaya_vereya_deaths_1904.py	9b098aa7d3ff9b24	death 3 м, л. 59об
+1904/nizhnyaya_vereya_deaths_1904.py	bf65830b33204ffe	death 4 м, л. 59об
+1904/nizhnyaya_vereya_deaths_1904.py	e0c446e5d8c5eefb	death 5 ж, л. 60об
+1904/nizhnyaya_vereya_deaths_1904.py	97d1f2f3e653ca68	death 6 ж, л. 61об
+1904/nizhnyaya_vereya_deaths_1904.py	81dee5572c600a87	death 7 ж, л. 63об
+1904/nizhnyaya_vereya_deaths_1904.py	ee36c4f70a5a5e2e	death 8 ж, л. 63об
+1904/nizhnyaya_vereya_marriages_1904.py	6fcef04e5c5414e2	marriage 1, л. 48об-49
+1904/nizhnyaya_vereya_marriages_1904.py	54cf49ede767ed56	marriage 2, л. 48об-49
+1904/nizhnyaya_vereya_marriages_1904.py	94f5bdef607816cb	marriage 3, л. 49об-50
+1905/nizhnyaya_vereya_births_1905.py	e13d7ee7cf8e2ba0	birth 1 м, л. 65об,67
+1905/nizhnyaya_vereya_births_1905.py	7edec4de1445b4c2	birth 2 м, л. 69об-70
+1905/nizhnyaya_vereya_births_1905.py	00d7cefd46db221f	birth 3 м, л. 69об-70
+1905/nizhnyaya_vereya_births_1905.py	a656ba77a26bf625	birth 4 ж, л. 70об-71
+1905/nizhnyaya_vereya_births_1905.py	844e818d5b3038a9	birth 5 м, л. 71об-72
+1905/nizhnyaya_vereya_births_1905.py	27b7a61ddf5b461d	birth 6 м, л. 75об-76
+1905/nizhnyaya_vereya_births_1905.py	48a9f74443fba19b	birth 7 ж, л. 75об-76
+1905/nizhnyaya_vereya_births_1905.py	613bef280b0194f0	birth 8 м, л. 78об-79
+1905/nizhnyaya_vereya_births_1905.py	52f7d3e4e2bf286e	birth 9 ж, л. 79об-80
+1905/nizhnyaya_vereya_births_1905.py	725fd936d3aa94fa	birth 10 м, л. 80об-81
+1905/nizhnyaya_vereya_deaths_1905.py	e814df062aa55ce3	death 1 ж, л. 92
+1905/nizhnyaya_vereya_deaths_1905.py	605bfb7144adc9e0	death 2 м, л. 97об
+1905/nizhnyaya_vereya_deaths_1905.py	77c55b04d6f9dfcb	death 3 м, л. 98об
+1906/nizhnyaya_vereya_births_1906.py	667bf7006644f426	birth 1 ж, л. 109об-110
+1906/nizhnyaya_vereya_births_1906.py	4bf514e2e0d3afbb	birth 2 м, л. 109об-110
+1906/nizhnyaya_vereya_births_1906.py	040f9f1879bf4789	birth 3 ж, л. 110об-111
+1906/nizhnyaya_vereya_births_1906.py	d70ea31696f99346	birth 4 м, л. 111об-112
+1906/nizhnyaya_vereya_births_1906.py	13b26ae9f19f1614	birth 5 м, л. 112об,114
+1906/nizhnyaya_vereya_births_1906.py	850087dab0fef018	birth 6 ж, л. 116об-117
+1906/nizhnyaya_vereya_births_1906.py	fcd434f0481e1e38	birth 7 м, л. 119об-120
+1906/nizhnyaya_vereya_births_1906.py	ae156d52e3f5088d	birth 8 ж, л. 120об,122
+1906/nizhnyaya_vereya_births_1906.py	e9b23ecade0807ca	birth 9 ж, л. 122об-123
+1906/nizhnyaya_vereya_deaths_1906.py	c79eaaed893970a4	death 1 м, л. 139об
+1906/nizhnyaya_vereya_deaths_1906.py	7436c627ea0535f4	death 2 ж, л. 140об
+1906/nizhnyaya_vereya_deaths_1906.py	fdb53d15e66902b1	death 3 ж, л. 141об
+1906/nizhnyaya_vereya_deaths_1906.py	195e8cfadf51af8e	death 4 м, л. 142об
+1906/nizhnyaya_vereya_deaths_1906.py	fe6d11ca46faa2f8	death 5 м, л. 144об
+1906/nizhnyaya_vereya_deaths_1906.py	c010faa484b845f2	death 6 ж, л. 149об
+1906/nizhnyaya_vereya_deaths_1906.py	b331abd7b2e0a970	death 7 м, л. 150об
+1906/nizhnyaya_vereya_deaths_1906.py	f9f27b9c0976da25	death 8 ж, л. 152об
+1906/nizhnyaya_vereya_marriages_1906.py	0f6078352fdf63a7	marriage 1, л. 129об-130
+1906/nizhnyaya_vereya_marriages_1906.py	767fea247355734c	marriage 2, л. 132об-133
+1906/nizhnyaya_vereya_marriages_1906.py	e94c6670a96ba4d2	marriage 3, л. 134об-135
+1907/nizhnyaya_vereya_births_1907.py	409857caf415dfc9	birth 1 ж, л. 154об-155
+1907/nizhnyaya_vereya_births_1907.py	1bac95342105c6fc	birth 2 м, л. 155об-156
+1907/nizhnyaya_vereya_births_1907.py	7bb35a4ed0be6c46	birth 3 ж, л. 157об-158
+1907/nizhnyaya_vereya_births_1907.py	15a5e4e7561d40ca	birth 4 м, л. 158об-159
+1907/nizhnyaya_vereya_births_1907.py	f05d6422abd07a90	birth 5 ж, л. 165об-166
+1907/nizhnyaya_vereya_births_1907.py	7726b1a302980273	birth 6 м, л. 166об-167
+1907/nizhnyaya_vereya_births_1907.py	b3dd2759b6a27672	birth 7 м, л. 168об-169
+1907/nizhnyaya_vereya_births_1907.py	895670903ec85c74	birth 8 м, л. 173об-174
+1907/nizhnyaya_vereya_deaths_1907.py	46cabeb879006d20	death 1 ж, л. 183об
+1907/nizhnyaya_vereya_deaths_1907.py	76c4d0652fac241d	death 2 ж, л. 187об
+1908/nizhnyaya_vereya_births_1908.py	fb794edee0a7024a	birth 1 ж, л. 193об-194
+1908/nizhnyaya_vereya_births_1908.py	b609de7ca8111efa	birth 2 м, л. 197об,198
+1908/nizhnyaya_vereya_births_1908.py	edc01602d3f09285	birth 3 ж, л. 200об-201
+1908/nizhnyaya_vereya_births_1908.py	324316f8317f231f	birth 4 м, л. 204об-205
+1908/nizhnyaya_vereya_births_1908.py	52d3f5a1906f1fbd	birth 5 м, л. 205об-206
+1908/nizhnyaya_vereya_births_1908.py	35710131e27aa212	birth 6 м, л. 208об-209
+1908/nizhnyaya_vereya_births_1908.py	65d03d0595658f08	birth 7 ж, л. 212об-213
+1908/nizhnyaya_vereya_births_1908.py	de77851254492673	birth 8 м, л. 212об-213
+1908/nizhnyaya_vereya_births_1908.py	284ebdba3d0fbaa7	birth 9 ж, л. 215об-216
+1908/nizhnyaya_vereya_marriages_1908.py	10e29bd7cbf8535e	marriage 1, л. 220об-221
+1908/nizhnyaya_vereya_marriages_1908.py	6f73bcfa0c86e652	marriage 2, л. 221об-222
+1908/nizhnyaya_vereya_marriages_1908.py	992e6a84ad4dd517	marriage 3, л. 221об-222
+1908/nizhnyaya_vereya_marriages_1908.py	4c4c032154f7deb8	marriage 4, л. 223об-224
+1908/nizhnyaya_vereya_marriages_1908.py	f401db6f496aaa5f	marriage 5, л. 228об-229
+1909/nizhnyaya_vereya_births_1909.py	935610c54a594477	birth 1 м, л. 231об-232
+1909/nizhnyaya_vereya_births_1909.py	12ce8531b23002b8	birth 2 ж, л. 237об-238
+1909/nizhnyaya_vereya_births_1909.py	911cd29c19668a2e	birth 3 м, л. 240об-241
+1909/nizhnyaya_vereya_births_1909.py	a19877471683e679	birth 4 м, л. 241об-242
+1909/nizhnyaya_vereya_births_1909.py	725993298d92226c	birth 5 м, л. 244об-245
+1909/nizhnyaya_vereya_births_1909.py	e9b0123677085e56	birth 6 м, л. 247об-248
+1909/nizhnyaya_vereya_births_1909.py	e9f09baa85b77f04	birth 7 ж, л. 248об,250
+1909/nizhnyaya_vereya_births_1909.py	313ec1485b7a6c19	birth 8 м, л. 248об,250
+1909/nizhnyaya_vereya_births_1909.py	158c71a8e7a76c01	christening 9 ж, л. 249-249об
+1909/nizhnyaya_vereya_births_1909.py	4089d1c3192a9801	birth 10 ж, л. 250об-251
+1909/nizhnyaya_vereya_births_1909.py	d90fa7ed61f764f1	birth 11 м, л. 250об-251
+1909/nizhnyaya_vereya_births_1909.py	d6319325c1561002	birth 12 ж, л. 251об-252
+1909/nizhnyaya_vereya_births_1909.py	bc646ca25d774276	birth 13 м, л. 251об-252
+1909/nizhnyaya_vereya_births_1909.py	5a2e72cf6453f934	birth 14 ж, л. 253об-254
+1909/nizhnyaya_vereya_deaths_1909.py	7e3373b69a7f1d75	death 1 м, л. 262об
+1909/nizhnyaya_vereya_deaths_1909.py	6e5d38fb50b37fe9	death 2 ж, л. 270об
+1909/nizhnyaya_vereya_deaths_1909.py	23ec06a637ff7611	death 3 ж, л. 271об
+1909/nizhnyaya_vereya_marriages_1909.py	2764b24cecb5a07f	marriage 1, л. 255об-256
+1909/nizhnyaya_vereya_marriages_1909.py	ac922e21f6248780	marriage 2, л. 255об-256
+1910/nizhnyaya_vereya_births_1910.py	1ac4f0449395eeaf	birth 1 ж, л. 272об-274
+1910/nizhnyaya_vereya_births_1910.py	290a702a6395343f	birth 2 м, л. 281об-282
+1910/nizhnyaya_vereya_births_1910.py	bb4eb111a7895db3	birth 3 м, л. 285об-286
+1910/nizhnyaya_vereya_births_1910.py	0c78597ee9574d4f	birth 4 ж, л. 290об-291
+1910/nizhnyaya_vereya_births_1910.py	f9d1d7d70fb75fd9	birth 5 ж, л. 294об,298
+1910/nizhnyaya_vereya_births_1910.py	cc8955f2ef39d806	birth 6 м, л. 294об,298
+1910/nizhnyaya_vereya_births_1910.py	2421dc2e6c7833a6	birth 7 м, л. 295,295об
+1910/nizhnyaya_vereya_births_1910.py	baaccc6eff5be524	birth 8 ж, л. 301об,303
+1910/nizhnyaya_vereya_births_1910.py	15003b732cfdebee	birth 9 ж, л. 301об,303
+1910/nizhnyaya_vereya_deaths_1910.py	5245847ddcf07403	death 1 м, л. 311об
+1910/nizhnyaya_vereya_deaths_1910.py	1a59efa75e0f3f21	death 2 м, л. 313об
+1910/nizhnyaya_vereya_deaths_1910.py	40055a43cfa68b12	death 3 ж, л. 313об
+1910/nizhnyaya_vereya_marriages_1910.py	a295620bc6c66ec0	marriage 1, л. 308об-309
+1911/nizhnyaya_vereya_deaths_1911.py	179f1d66ace9829e	death 1 м, л. 360об
+1912/nizhnyaya_vereya_births_1912.py	6124cac6e89c8775	birth 1 ж, л. 325
+1912/nizhnyaya_vereya_births_1912.py	3fc1650c26d6df01	birth 3 ж, л. 326об-327
+1912/nizhnyaya_vereya_births_1912.py	3f6a0fa1a3dc0b79	birth 2 м, л. 328
+1912/nizhnyaya_vereya_births_1912.py	3d6dc9f194fd05b6	birth 4 м, л. 335об-336
+1912/nizhnyaya_vereya_births_1912.py	67703ba93ac3f1d0	birth 5 ж, л. 338об-339
+1912/nizhnyaya_vereya_births_1912.py	20637b665301f339	birth 6 м, л. 340об-341
+1912/nizhnyaya_vereya_births_1912.py	8c39763184684c12	birth 7 ж, л. 341об-342
+1912/nizhnyaya_vereya_births_1912.py	75848a95f20c3096	birth 8 ж, л. 342об-343
+1912/nizhnyaya_vereya_births_1912.py	dc9696ee85e807b8	birth 9 ж, л. 347об,348
+1912/nizhnyaya_vereya_births_1912.py	2c0726eeba098620	birth 10 м, л. 349об-350
+1912/nizhnyaya_vereya_deaths_1912.py	8e54dd43ded34e51	death 1 м, л. 364об
+1912/nizhnyaya_vereya_deaths_1912.py	a5c4ea9365f89d85	death 2 ж, л. 366об
+1912/nizhnyaya_vereya_deaths_1912.py	7299e4c89ec9ebb5	death 3 ж, л. 368об
+1912/nizhnyaya_vereya_marriages_1912.py	56430c7c6de1fe45	marriage 2, л. 351об-352
+1912/nizhnyaya_vereya_marriages_1912.py	1ad949ad0bbbe920	marriage 3, л. 351об-352
+1912/nizhnyaya_vereya_marriages_1912.py	d0e5ebf4a44936df	marriage 1, л. 253об-354
+1912/nizhnyaya_vereya_marriages_1912.py	4327667d188c3caf	marriage 4, л. 354об-355
+1913/nizhnyaya_vereya_births_1913.py	30c19bd014c7688e	birth 2 м, л. 380об,384
+1913/nizhnyaya_vereya_births_1913.py	7e6254cedd10886c	birth 3 ж, л. 383об-383а
+1913/nizhnyaya_vereya_births_1913.py	b6f85664b33c929a	birth 4 м, л. 386об-387
+1913/nizhnyaya_vereya_births_1913.py	52472369bc266ef0	birth 5 м, л. 388об,391
+1913/nizhnyaya_vereya_births_1913.py	ccda2e6a7d476acb	birth 6 м, л. 393об-394
+1913/nizhnyaya_vereya_births_1913.py	135bc51aadfc2061	birth 1 ж, л. 395
+1913/nizhnyaya_vereya_births_1913.py	31215c0ef1a8809e	birth 7 ж, л. 397об,398
+1913/nizhnyaya_vereya_births_1913.py	4ae04a3c9f983fcc	birth 8 м, л. 398об-399
+1913/nizhnyaya_vereya_births_1913.py	1caf7b4361f72b14	birth 9 ж, л. 408об,410
+1913/nizhnyaya_vereya_deaths_1913.py	e864a4aa64f397fc	death 1 ж, л. 421об
+1913/nizhnyaya_vereya_deaths_1913.py	49f38dad1d822d3b	death 2 м, л. 422об
+1913/nizhnyaya_vereya_deaths_1913.py	048c29278a6b64a5	death 3 м, л. 423об
+1913/nizhnyaya_vereya_deaths_1913.py	c68b03c7e3451299	death 4 м, л. 427об
+1913/nizhnyaya_vereya_deaths_1913.py	e0aad6cdef3d3890	death 5 м, л. 428об
+1913/nizhnyaya_vereya_deaths_1913.py	785f2f9877853041	death 6 ж, л. 428об
+1913/nizhnyaya_vereya_deaths_1913.py	6509b1b7af440900	death 7 м, л. 428об
+1913/nizhnyaya_vereya_deaths_1913.py	94eda42a42dc0d48	death 8 ж, л. 429об
+1913/nizhnyaya_vereya_deaths_1913.py	960bd7b1467cfdaf	death 9 м, л. 433об
+1913/nizhnyaya_vereya_deaths_1913.py	74c7fc40b6829572	death 10 м, л. 433об
+1913/nizhnyaya_vereya_marriages_1913.py	f7be0b933afe8190	marriage 1, л. 412об-413
+1913/nizhnyaya_vereya_marriages_1913.py	9703e7bd58c46356	marriage 2, л. 414об-415
+1913/nizhnyaya_vereya_marriages_1913.py	a9c07898a18c6809	marriage 3, л. 416об-417
+1913/nizhnyaya_vereya_marriages_1913.py	144434cf8732338b	marriage 4, л. 417об-418
+1913/nizhnyaya_vereya_marriages_1913.py	ffe231bae57ee835	marriage 5, л. 417об-418
+1914/nizhnyaya_vereya_births_1914.py	f8d37cc993fe8a2a	birth 1 м, л. 439об-440
+1914/nizhnyaya_vereya_births_1914.py	6934ea4c49a621ac	birth 2 м, л. 439об-440
+1914/nizhnyaya_vereya_births_1914.py	d08947d8027ab2f3	birth 3 ж, л. 441об-442
+1914/nizhnyaya_vereya_births_1914.py	b51990460a4a5e37	birth 4 ж, л. 442об-443
+1914/nizhnyaya_vereya_births_1914.py	1007614fe4e6a18e	birth 5 м, л. 443об-444
+1914/nizhnyaya_vereya_births_1914.py	538e2bbe217e59d6	birth 6 м, л. 448об-449
+1914/nizhnyaya_vereya_births_1914.py	8655c82b53f54eac	birth 6 ж, л. 448об-449
+1914/nizhnyaya_vereya_births_1914.py	12dcd42c31745cae	birth 7 ж, л. 448об-449
+1914/nizhnyaya_vereya_births_1914.py	cb26d9ee80084e2e	birth 8 м, л. 452об-453
+1914/nizhnyaya_vereya_births_1914.py	a06d4113f7200a9d	birth 9 м, л. 452об-453
+1914/nizhnyaya_vereya_births_1914.py	e7191b2d55634258	birth 10 ж, л. 455об-456
+1914/nizhnyaya_vereya_births_1914.py	e957bebadd93e6a8	birth 11 м, л. 456об-457
+1914/nizhnyaya_vereya_deaths_1914.py	e5164f00074803ce	death 1 м, л. 472об
+1914/nizhnyaya_vereya_deaths_1914.py	0eea48d0b26fe1d8	death 2 м, л. 473об
+1914/nizhnyaya_vereya_deaths_1914.py	1d239355c23dfe5f	death 3 ж, л. 474об
+1914/nizhnyaya_vereya_marriages_1914.py	725cb42ba288546c	marriage 1, л. 465об-466
+1914/nizhnyaya_vereya_marriages_1914.py	d95b9bcce85dbc38	marriage 2, л. 466об-467
+1914/nv_external_sources_1914.py	c6849868cb6f3fc4	wwi_record https://gwar.mil.ru/heroes/chelovek_donesenie13638130/
+1914/nv_external_sources_1914.py	fa7845beefbe0375	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital22640806/
+1915/nizhnyaya_vereya_births_1915.py	a837285e7157e75c	birth 1 м, л. 3 об
+1915/nizhnyaya_vereya_births_1915.py	847f4fc2fca7c0d8	birth 1 м, л. 4 об
+1915/nizhnyaya_vereya_births_1915.py	c10f4c0d1f665cff	birth 1 м, л. 5 об
+1915/nizhnyaya_vereya_births_1915.py	81703587f6ac448b	birth 1 ж, л. 11
+1915/nizhnyaya_vereya_births_1915.py	6fa23e27c4aaf867	birth 1 ж, л. 13 об-14
+1915/nizhnyaya_vereya_deaths_1915.py	22a9cd1e26fe7d0f	death 1 ж, л. 29 об
+1915/nv_external_sources_1915.py	89af00db68e02a45	wwi_record https://gwar.mil.ru/heroes/chelovek_donesenie10255969/
+1915/nv_external_sources_1915.py	93cb78a5e648967e	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital545998/
+1915/nv_external_sources_1915.py	ab33be7442af4d36	wwi_record https://gwar.mil.ru/heroes/chelovek_donesenie13246745/
+1915/nv_external_sources_1915.py	b6b6573338a4983a	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital20855162/
+1915/nv_external_sources_1915.py	8d8bb2f2828c62c9	wwi_record https://gwar.mil.ru/heroes/chelovek_donesenie12318489/
+1915/nv_external_sources_1915.py	d25a9c4f1a123c94	wwi_record https://gwar.mil.ru/heroes/chelovek_donesenie12319717/
+1915/nv_external_sources_1915.py	bfea1587c376b0e8	wwi_record https://gwar.mil.ru/heroes/chelovek_donesenie12319714/
+1915/nv_external_sources_1915.py	fff35a6645a4c8f7	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital982114/
+1915/nv_external_sources_1915.py	28c0156eda717e8f	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital2056322/
+1915/nv_external_sources_1915.py	631344a0727fa786	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital20324730/
+1915/nv_external_sources_1915.py	400688003dc76596	wwi_record https://gwar.mil.ru/heroes/chelovek_donesenie13193908/
+1915/nv_external_sources_1915.py	447a3c7ba501a801	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital22718663/
+1916/nizhnyaya_vereya_agri_census_1916_d714.py	ffa5ecf501d53d8a	household 1, л. 26-26 об.
+1916/nizhnyaya_vereya_agri_census_1916_d714.py	074e86f0e68de609	household 2, л. 29-29 об.
+1916/nizhnyaya_vereya_agri_census_1916_d714.py	4ead7eaa6bcd511b	household 3, л. 39-39 об.
+1916/nizhnyaya_vereya_agri_census_1916_d714.py	65d25f44800eb672	household 4, л. 40-40 об.
+1916/nizhnyaya_vereya_agri_census_1916_d714.py	e62a07ed0ebfeb7c	household 5, л. 45-45 об.
+1916/nizhnyaya_vereya_agri_census_1916_d714.py	653792af091a06ff	household 6, л. 65-65 об.
+1916/nizhnyaya_vereya_agri_census_1916_d714.py	5f7e352f784ee3b7	household 7, л. 66-66 об.
+1916/nizhnyaya_vereya_agri_census_1916_d715.py	367c780e4e5b32ec	household 1, л. 5-5 об.
+1916/nizhnyaya_vereya_agri_census_1916_d715.py	435ef18eca535908	household 2, л. 32-32 об.
+1916/nizhnyaya_vereya_agri_census_1916_d715.py	1c6fe0679e29d3ae	household 3, л. 33-33 об.
+1916/nizhnyaya_vereya_agri_census_1916_d715.py	7f3e1b149e1fe5a9	household 4, л. 34-34 об.
+1916/nizhnyaya_vereya_agri_census_1916_d716.py	48eca9fa7480e0a0	household 1, л. 11-11 об.
+1916/nizhnyaya_vereya_agri_census_1916_d716.py	5fb4918fe3313ad6	household 2, л. 15-15 об.
+1916/nizhnyaya_vereya_agri_census_1916_d716.py	916cf9e3ac15405c	household 3, л. 23-23 об.
+1916/nizhnyaya_vereya_births_1916.py	2c3c88dff5e1416b	birth 1 м, л. 58
+1916/nizhnyaya_vereya_births_1916.py	033d30b4ab5ff451	birth 1 м, л. 47 об-48
+1916/nizhnyaya_vereya_births_1916.py	8f2ac90f88a006da	birth 1 м, л. 48 об-49
+1916/nizhnyaya_vereya_births_1916.py	dcec2a04f4bcc81f	birth 2 м, л. 48 об-49
+1916/nizhnyaya_vereya_births_1916.py	f2413f49ab775e81	birth 1 м, л. 54 об; 55
+1916/nizhnyaya_vereya_births_1916.py	dbe331f0a1916244	birth 2 ж, л. 54 об; 55
+1916/nizhnyaya_vereya_deaths_1916.py	6b4ce3196a714efc	death 1 ж, л. 72 об
+1916/nv_external_sources_1916.py	232da9ff340b0bb1	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital21842543/
+1916/nv_external_sources_1916.py	55ef15063c6dfb03	wwi_record https://gwar.mil.ru/heroes/chelovek_donesenie11871727/
+1916/nv_external_sources_1916.py	80d5a2f70da59555	wwi_record https://gwar.mil.ru/heroes/chelovek_donesenie11992301/
+1916/nv_external_sources_1916.py	52cd47e4737f17bd	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital488171/
+1917/nizhnyaya_vereya_births_1917.py	f23b0c9a68bc6075	birth 1 ж, л. 78 об - 79
+1917/nizhnyaya_vereya_births_1917.py	16e63c9f6486d88d	birth 1 м, л. 79 об - 80
+1917/nizhnyaya_vereya_births_1917.py	8ab7384df6703597	birth 1 ж, л. 82 об - 83
+1917/nizhnyaya_vereya_births_1917.py	ab4089d86312dd6c	birth 1 ж, л. 88 об - 89
+1917/nizhnyaya_vereya_deaths_1917.py	89fc6e6b7efe77b5	death 1 м, л. 107 об
+1917/nizhnyaya_vereya_deaths_1917.py	e3eb0cb26299e23e	death 1 м, л. 109 об
+1917/nv_external_sources_1917.py	1e6c24ef6a4a2b16	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital172706/
+1917/nv_external_sources_1917.py	74b67438005492c8	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital1044573/
+1917/nv_external_sources_1917.py	e905d143969bea64	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital454365/
+1917/nv_external_sources_1917.py	94ccf37d0d5612d6	wwi_record https://gwar.mil.ru/heroes/chelovek_donesenie14846535/
+1917/nv_external_sources_1917.py	a16824ed8360556a	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital22153404/
+1917/nv_external_sources_1917.py	a3b270efb5291f73	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital770654/
+1918/nizhnyaya_vereya_births_1918.py	7bd3d9509a8d69a1	birth 1 ж, л. 89 об
+1918/nizhnyaya_vereya_births_1918.py	be33380c2b2187a4	birth 1 ж, л. 93 об: 95
+1918/nizhnyaya_vereya_births_1918.py	c86b307f297c67f0	birth 1 м, л. 96 об - 97
+1918/nizhnyaya_vereya_births_1918.py	93df15dcbc13f8bc	birth 1 ж, л. 98 об - 99
+1918/nizhnyaya_vereya_births_1918.py	cbcc109c9e565e3d	birth 1 ж, л. 99 об -100
+1918/nizhnyaya_vereya_births_1918.py	94d602a830673de3	birth 1 м, л. 101 об - 102
+1918/nizhnyaya_vereya_births_1918.py	c73ebaafa2a347a0	birth 1 м, л. 102 об - 103
+1918/nizhnyaya_vereya_deaths_1918.py	0f64246beab7f0e4	death 1 м, л. 115 об
+1918/nizhnyaya_vereya_deaths_1918.py	3733c2f90c5da0d5	death 1 ж, л. 117 об
+1918/nizhnyaya_vereya_deaths_1918.py	4eb0d8271841bd41	death 2 м, л. 117 об
+1919/nizhnyaya_vereya_births_1919.py	ff9a60b8b8a068d2	birth 1 ж, л. 120 об - 121
+1919/nizhnyaya_vereya_births_1919.py	fc35b6d97dd5469b	birth 1 ж, л. 121 об - 122
+1919/nizhnyaya_vereya_births_1919.py	5491bbf9a4251873	birth 1 ж, л. 125 об - 126
+1919/nizhnyaya_vereya_births_1919.py	d6b262cd3bb7ac01	birth 1 м, л. 126 об - 127
+1919/nizhnyaya_vereya_births_1919.py	83cb810b17783315	birth 1 м, л. 132 об - 133
+1919/nizhnyaya_vereya_births_1919.py	866223bc481e9f33	birth 1 ж, л. 134 об; 136
+1919/nizhnyaya_vereya_births_1919.py	17a15ccad7be8f6f	birth 2 м, л. 134 об; 136
+1919/nizhnyaya_vereya_births_1919.py	c83508d147ff0233	birth 3 ж, л. 134 об; 136
+1919/nizhnyaya_vereya_births_1919.py	6477e537582b1884	birth 1 ж, л. 136 об -137
+1919/nizhnyaya_vereya_deaths_1919.py	c997c1a1a0f94adb	death 1 м, л. 152 об
+1919/nizhnyaya_vereya_deaths_1919.py	cf38256dce6ad234	death 1 ж, л. 153 об
+1919/nizhnyaya_vereya_deaths_1919.py	d20e4d34352687ef	death 1 м, л. 156 об
+1919/nizhnyaya_vereya_deaths_1919.py	2752f82b6fc5f955	death 1 ж, л. 156 об
+1920/nizhnyaya_vereya_births_1920.py	d1b030c757f681b3	birth 1 ж, л. 141 об - 142
+1920/nizhnyaya_vereya_births_1920.py	42354240b1bc47d7	birth 1 м, л. 143 об - 144
+1920/nizhnyaya_vereya_births_1920.py	e4c675d64c772320	birth 1 ж, л. 144 об - 145
+1920/nizhnyaya_vereya_deaths_1920.py	dd0027a81a50ea15	death 1 ж, л. 162 об
+1920/nizhnyaya_vereya_deaths_1920.py	df30f9e3bc848f85	death 1 м, л. 163 об
+1920/nizhnyaya_vereya_deaths_1920.py	1c6cc349dfe1cfa7	death 2 ж, л. 163 об
+1920/nizhnyaya_vereya_deaths_1920.py	6431404caf42e737	death 1 м, л. 164 об
+1920/nizhnyaya_vereya_deaths_1920.py	9de6252b4019bbcc	death 1 ж, л. 165 об
+1925/nizhnyaya_vereya_births_1925.py	ba1592cf2b8427df	birth 1 м, л. 169 об -170
+1925/nizhnyaya_vereya_births_1925.py	8546deb52547f954	birth 1 м, л. 170 об - 171
+1925/nizhnyaya_vereya_births_1925.py	f8c9c2c527c9ef55	birth 2 м, л. 170 об - 171
+1925/nizhnyaya_vereya_births_1925.py	55da034435aa0dca	birth 3 ж, л. 170 об - 171
+1925/nizhnyaya_vereya_births_1925.py	5fcbbd5929a667b2	birth 1 ж, л. 171 об - 172
+1925/nizhnyaya_vereya_births_1925.py	c04618b3052ac76e	birth 1 ж, л. 171 об - 172
+1925/nizhnyaya_vereya_births_1925.py	a3ec68bc53b92564	birth 1 ж, л. 172 об -173
+1925/nizhnyaya_vereya_deaths_1925.py	227a35c3ac7397ce	death 1 ж, л. 201 об
+1925/nizhnyaya_vereya_marriages_1925.py	bc65b3ac9df76c2e	marriage 1, л. 195 об - 196
+1925/nizhnyaya_vereya_marriages_1925.py	8f4b05ac3f0e9ee7	marriage 1, л. 196 об - 197

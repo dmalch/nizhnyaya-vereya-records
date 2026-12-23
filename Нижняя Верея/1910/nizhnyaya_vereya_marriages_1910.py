@@ -13,7 +13,7 @@ nizhnyaya_vereya_marriages_1910 = marriage_records(
                                    witness1=person("Алексей", "Васильев", last_name_orig="Ладугин"),
                                    witness2=person("Ермолай", "Дорофеев", last_name_orig="Орлов"),
                                    witness3=person("Михаил", "Георгиев", last_name_orig="Суслов"),
-                                   witness4=person("Иоанн", "Николаев", "Фролов")),
+                                   witness4=person("Иоанн", "Николаев", "Фролов"), reviewed=False),
                           ),
           ),
     defaults=RecordDefaults(

@@ -2,7 +2,7 @@ from verso.ru.dsl import (EventDate, Month, WwiDocumentType, external_source_rec
                           wwi_record)
 from verso.ru.dsl.marital_status import MARRIED, SINGLE
 
-# WWI participant records from gwar.mil.ru («Памяти героев Великой войны»).
+# ai: WWI participant records from gwar.mil.ru («Памяти героев Великой войны»).
 nv_external_sources_1916 = external_source_records(
     "Нижняя Верея",
     wwi_record(
@@ -19,7 +19,7 @@ nv_external_sources_1916 = external_source_records(
         archive="РГВИА",
         fund="Картотека бюро учёта потерь в Первой мировой войне (офицеров и солдат)",
         archive_location="Шкаф без номера, ящик 1668-К",
-        scan_file="scans/wwi_kudasov_vasilij_1916.jpg",
+        scan_file="scans/wwi_kudasov_vasilij_1916.jpg", reviewed=False,
     ),
     wwi_record(
         person("Владимиръ", "Алексѣевъ", "Кондрашевъ", residence="Нижняя Верея"),
@@ -35,7 +35,7 @@ nv_external_sources_1916 = external_source_records(
         fund="Ф. 16196 — Особое делопроизводство по сбору и регистрации сведений о выбывших за смертью, ранами и без вести (1914–1918)",
         inventory="Оп. 1, Именные списки потерь солдат и офицеров 1914–1918 (по полкам и бригадам)",
         case="Д. 233, Списки потерь солдат 106 пехотного Уфимского полка",
-        scan_file="scans/wwi_kondrashev_vladimir_1916.jpg",
+        scan_file="scans/wwi_kondrashev_vladimir_1916.jpg", reviewed=False,
     ),
     wwi_record(
         person("Александръ", "Ивановъ", "Липатовъ", residence="Старая Верея"),
@@ -51,7 +51,7 @@ nv_external_sources_1916 = external_source_records(
         fund="Ф. 16196 — Особое делопроизводство по сбору и регистрации сведений о выбывших за смертью, ранами и без вести (1914–1918)",
         inventory="Оп. 1, Именные списки потерь солдат и офицеров 1914–1918 (по полкам и бригадам)",
         case="Д. 918, Списки потерь солдат 10 Заамурского пограничного пехотного полка",
-        scan_file="scans/wwi_lipatov_aleksandr_1916.jpg",
+        scan_file="scans/wwi_lipatov_aleksandr_1916.jpg", reviewed=False,
     ),
     wwi_record(
         person("Григорій", "Ивановичъ", "Ветушкинъ", residence="Нижняя Верея"),
@@ -64,6 +64,6 @@ nv_external_sources_1916 = external_source_records(
         archive="РГВИА",
         fund="Картотека бюро учёта потерь в Первой мировой войне (офицеров и солдат)",
         archive_location="Шкаф без номера, ящик 613-В",
-        scan_file="scans/wwi_vetushkin_grigorij_1916.jpg",
+        scan_file="scans/wwi_vetushkin_grigorij_1916.jpg", reviewed=False,
     ),
 )

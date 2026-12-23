@@ -10,7 +10,7 @@ nizhnyaya_vereya_deaths_1925 = death_records(
           *death_month(Month.APRIL,
                        death(1, Gender.FEMALE, 17, 19,
                              deceased=person("Евдокия", "Алексеева", last_name_orig="Ладугина"),
-                             cause_of_death=NOT_IN_DOCUMENT),
+                             cause_of_death=NOT_IN_DOCUMENT, reviewed=False),
                        ),
           ),
     defaults=RecordDefaults(

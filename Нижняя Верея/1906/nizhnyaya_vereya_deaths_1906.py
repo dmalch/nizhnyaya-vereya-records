@@ -11,7 +11,7 @@ nizhnyaya_vereya_deaths_1906 = death_records(
                        death(1, Gender.MALE, 8, 10,
                              deceased=person("Симеон"), age="9 мес",
                              relatives=[relative(person("Павел", "Иоаннов", last_name_orig="Гусев"), Relationship.FATHER)],
-                             cause_of_death=COUGH),
+                             cause_of_death=COUGH, reviewed=False),
                        ),
           ),
     *page("140об",
@@ -19,7 +19,7 @@ nizhnyaya_vereya_deaths_1906 = death_records(
                        death(2, Gender.FEMALE, 20, 22,
                              deceased=person("Александра"), age="2 мес",
                              relatives=[relative(person("Василий", "Дмитриев", last_name_orig="Гусев"), Relationship.FATHER)],
-                             cause_of_death=DIARRHEA),
+                             cause_of_death=DIARRHEA, reviewed=False),
                        ),
           ),
     *page("141об",
@@ -28,7 +28,7 @@ nizhnyaya_vereya_deaths_1906 = death_records(
                              deceased=person("Екатерина"),
                              age=11,
                              relatives=[relative(person("Иоанн", "Ионов", last_name_orig="Ладугин"), Relationship.FATHER)],
-                             cause_of_death=SCARLATINA),
+                             cause_of_death=SCARLATINA, reviewed=False),
                        ),
           ),
     *page("142об",
@@ -36,7 +36,7 @@ nizhnyaya_vereya_deaths_1906 = death_records(
                        death(4, Gender.MALE, 17, 19,
                              deceased=person("Иоанн"), age= "2 нед",
                              relatives=[relative(person("Борис", "Аврамов", last_name_orig="Гусев", residence="Старая Верея"), Relationship.FATHER)],
-                             cause_of_death=WEAKNESS),
+                             cause_of_death=WEAKNESS, reviewed=False),
                        ),
           ),
     *page("144об",
@@ -44,22 +44,22 @@ nizhnyaya_vereya_deaths_1906 = death_records(
                        death(5, Gender.MALE, 8, 10,
                              deceased=person("Иоанн"), age="1 мес",
                              relatives=[relative(person("Василий", "Семенов", last_name_orig="Гусев"), Relationship.FATHER)],
-                             cause_of_death=DIARRHEA),
+                             cause_of_death=DIARRHEA, reviewed=False),
                        ),
           ),
     *page("149об",
           *death_month(Month.AUGUST,
-                       # Переопределение месяца стояло на d_month, а относится к
-                       # погребению: запись № 6 идёт на л. 149об между июльской
-                       # (№ 5, л. 144об) и сентябрьской (№ 7, 28 сентября,
-                       # л. 150об), то есть в августовом разделе книги. Умерла
-                       # 30 августа, погребена 1 сентября. Скана нет: альбом
-                       # «Нижняя Верея» в Photos пуст, сверено по порядку
-                       # листов и номеров записей.
+                       # ai: Переопределение месяца стояло на d_month, а относится к
+                       # ai: погребению: запись № 6 идёт на л. 149об между июльской
+                       # ai: (№ 5, л. 144об) и сентябрьской (№ 7, 28 сентября,
+                       # ai: л. 150об), то есть в августовом разделе книги. Умерла
+                       # ai: 30 августа, погребена 1 сентября. Скана нет: альбом
+                       # ai: «Нижняя Верея» в Photos пуст, сверено по порядку
+                       # ai: листов и номеров записей.
                        death(6, Gender.FEMALE, 30, 1, b_month=Month.SEPTEMBER,
                              deceased=person("Александра"), age=2.5,
                              relatives=[relative(person("Андрей", "Иосифов", last_name_orig="Ладугин"), Relationship.FATHER)],
-                             cause_of_death=DIARRHEA),
+                             cause_of_death=DIARRHEA, reviewed=False),
                        ),
           ),
     *page("150об",
@@ -67,7 +67,7 @@ nizhnyaya_vereya_deaths_1906 = death_records(
                        death(7, Gender.MALE, 28, 28,
                              deceased=person("Василий"), age="5 мес",
                              relatives=[relative(person("Андриан", "Архипов", last_name_orig="Гусев", status=SOLDIER, comment="уволенный в запас армии", residence="Старая Верея"), Relationship.FATHER)],
-                             cause_of_death=SCARLATINA),
+                             cause_of_death=SCARLATINA, reviewed=False),
                        ),
           ),
     *page("152об",
@@ -75,7 +75,7 @@ nizhnyaya_vereya_deaths_1906 = death_records(
                        death(8, Gender.FEMALE, 4, 5,
                              deceased=person("Наталья"), age=3,
                              relatives=[relative(person("Михаил", "Архипов", last_name_orig="Гусев", residence="Старая Верея"), Relationship.FATHER)],
-                             cause_of_death=SCARLATINA),
+                             cause_of_death=SCARLATINA, reviewed=False),
                        ),
           ),
     defaults=RecordDefaults(

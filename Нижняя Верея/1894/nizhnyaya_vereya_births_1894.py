@@ -10,7 +10,7 @@ nizhnyaya_vereya_births_1894 = birth_records(
                        birth(1, Gender.MALE, 21, 22,
                              child=person("Павел"),
                              father=person("Иван", "Семенов", last_name_orig="Гусев"),
-                             mother=person("Александра", "Филипова")),
+                             mother=person("Александра", "Филипова"), reviewed=False),
                        ),
           ),
     *page("6об",
@@ -18,7 +18,7 @@ nizhnyaya_vereya_births_1894 = birth_records(
                        birth(2, Gender.FEMALE, None, 3,
                              child=person("Екатерина"),
                              father=person("Андреян", "Архипов", last_name_orig="Гусев", residence="Старая Верея"),
-                             mother=person("Анастасия", "Панкратова")),
+                             mother=person("Анастасия", "Панкратова"), reviewed=False),
                        ),
           ),
     defaults=RecordDefaults(

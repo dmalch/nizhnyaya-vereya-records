@@ -3,10 +3,10 @@ from verso.ru.dsl import (Gender, Month, RecordDefaults, Relationship, death, de
 from verso.ru.dsl.causes_of_death import CONSUMPTION, DIARRHEA, FEVER
 from verso.ru.dsl.statuses import KAZENNYJ_PEASANT_FEMALE, KAZENNYJ_PEASANT_MALE, KAZENNYJ_PEASANT_WIFE, MAIDEN
 
-# Метрическая книга Николаевской церкви с. Степанькова за 1835 г., часть третья. **ГАВО ф. 556 оп. 111 д. 348,
-# лл. 251–253об** (альбом «Степаньково 1835 (ГАВО 556-111-348)»). Прочитана вся часть 07.11.2026; НВ — восемь
-# погребеній. Итогъ книги (253об): родилось 47 м / 50 ж, браковъ 22, умерло 32 м / 29 ж. Счетъ умершихъ —
-# отдѣльно по полу; въ книгѣ одна дата («Кто и когда именно померъ»). Лѣтомъ — понос. reviewed=False.
+# ai: Метрическая книга Николаевской церкви с. Степанькова за 1835 г., часть третья. **ГАВО ф. 556 оп. 111 д. 348,
+# ai: лл. 251–253об** (альбом «Степаньково 1835 (ГАВО 556-111-348)»). Прочитана вся часть 07.11.2026; НВ — восемь
+# ai: погребеній. Итогъ книги (253об): родилось 47 м / 50 ж, браковъ 22, умерло 32 м / 29 ж. Счетъ умершихъ —
+# ai: отдѣльно по полу; въ книгѣ одна дата («Кто и когда именно померъ»). Лѣтомъ — понос. reviewed=False.
 
 DEFAULTS = RecordDefaults(residence="Нижняя Верея", status_male=KAZENNYJ_PEASANT_MALE,
                           status_female=KAZENNYJ_PEASANT_FEMALE)

@@ -11,7 +11,7 @@ nizhnyaya_vereya_deaths_1907 = death_records(
                        death(1, Gender.FEMALE, 11, 12,
                              deceased=person("Анастасия"), age="4 мес",
                              relatives=[relative(person("Димитрий", "Феодоров", last_name_orig="Гусев"), Relationship.FATHER)],
-                             cause_of_death=SMALLPOX),
+                             cause_of_death=SMALLPOX, reviewed=False),
                        ),
           ),
     *page("187об",
@@ -19,7 +19,7 @@ nizhnyaya_vereya_deaths_1907 = death_records(
                        death(2, Gender.FEMALE, 4, 6,
                              deceased=person("Екатерина"), age="11 мес",
                              relatives=[relative(person("Алексей", "Васильев", last_name_orig="Ладугин"), Relationship.FATHER)],
-                             cause_of_death=DIARRHEA),
+                             cause_of_death=DIARRHEA, reviewed=False),
                        ),
           ),
     defaults=RecordDefaults(

@@ -4,7 +4,7 @@ from verso.ru.dsl.marital_status import SINGLE, SINGLE_FEMALE, WIDOW, WIDOWER
 census = census_records(
     "ГАВО", "433", "1", "129", "Нижняя Верея", 1897,
 
-    # Л. 88-89 — Гусев Василий Григорьев
+    # ai: Л. 88-89 — Гусев Василий Григорьев
     household("1",
               member(1, person("Василий", "Григорьев", "Гусев"), CensusRole.HEAD, age=45, occupation="лесной объездчик", comment="грамотный (дома)"),
               member(2, person("Марья", "Максимова"), CensusRole.WIFE, age=36),
@@ -15,9 +15,9 @@ census = census_records(
               member(7, person("Анна"), CensusRole.DAUGHTER, age=7, origin="Ардатовский уезд", comment="в источнике: родилась в Ардатовском уезде"),
               member(8, person("Марья"), CensusRole.DAUGHTER, age=11),
               member(9, person("Матрена", "Александрова"), CensusRole.DAUGHTER_IN_LAW, ref_member=4, age=18),
-              page="88-89", comment="семья в полном составе отсутствует – Нижегородская губ. Ардатовский уезд"),
+              page="88-89", comment="семья в полном составе отсутствует – Нижегородская губ. Ардатовский уезд", reviewed=False),
 
-    # Л. 90-91, 92 об.-93 — Гусев Семен Ипполитов
+    # ai: Л. 90-91, 92 об.-93 — Гусев Семен Ипполитов
     household("2",
               member(1, person("Семен", "Ипполитов", "Гусев"), CensusRole.HEAD, age=67, comment="грамотный (дома у солдата)"),
               member(2, person("Неонила", "Ксенофонтова"), CensusRole.WIFE, age=48),
@@ -30,9 +30,9 @@ census = census_records(
               member(9, person("Александра", "Филипова"), CensusRole.WIFE, ref_member=3, age=27, comment="грамотная (дома у девицы)"),
               member(10, person("Александр", "Иванов"), CensusRole.GRANDSON, ref_member=1, age=7, parent_member=3, comment="роль в оригинале: внук и сын №3"),
               member(11, person("Павел", "Иванов"), CensusRole.GRANDSON, ref_member=1, age=3, parent_member=3, comment="роль в оригинале: внук и сын №3"),
-              member(12, person("Михаил", "Иванов"), CensusRole.GRANDSON, ref_member=1, age=1, parent_member=3, comment="роль в оригинале: внук и сын №3"), page="90-91, 92об-93"),
+              member(12, person("Михаил", "Иванов"), CensusRole.GRANDSON, ref_member=1, age=1, parent_member=3, comment="роль в оригинале: внук и сын №3"), page="90-91, 92об-93", reviewed=False),
 
-    # Л. 98-99 — Гусев Иван Антонов
+    # ai: Л. 98-99 — Гусев Иван Антонов
     household("3",
               member(1, person("Иван", "Антонов", "Гусев"), CensusRole.HEAD, age=45, occupation="извоз и пчеловодство"),
               member(2, person("Петр", "Антонов", "Гусев"), CensusRole.BROTHER, age=24, comment="отсутствует – на военной службе; грамотный (дома у священника)"),
@@ -40,9 +40,9 @@ census = census_records(
               member(4, person("Евдокия", "Яковлева"), CensusRole.WIFE, ref_member=2, age=24, origin="Черничка", comment="в источнике: род. в д. Черничка Меленковского у."),
               member(5, person("Наталия"), CensusRole.DAUGHTER, ref_member=2, age=4),
               member(6, person("Анна"), CensusRole.DAUGHTER, ref_member=2, age="5 мес"),
-              page="98-99"),
+              page="98-99", reviewed=False),
 
-    # Л. 118-119 — Ладугин Леонтий Савватеев
+    # ai: Л. 118-119 — Ладугин Леонтий Савватеев
     household("4",
               member(1, person("Леонтий", "Савватеев", "Ладугин"), CensusRole.HEAD, age=53, marital_status=WIDOWER, comment="грамотный (дома у солдата)"),
               member(2, person("Андрей"), CensusRole.SON, age=25, occupation="рубка леса в казенном лесу", comment="грамотный (дома у солдата)"),
@@ -58,9 +58,9 @@ census = census_records(
                      comment="Отсутствует в переписи 1897; первая жена Андрея Леонтьевича и мать Ивана "
                              "(МК 1892 №5). Мария Ерофеева (№4) — 18 лет в 1897, т.е. не мать "
                              "четырёхлетнего Ивана; добавлена вручную для генеалогической цепочки"),
-              page="118-119"),
+              page="118-119", reviewed=False),
 
-    # Л. 120-121, 122 об. – 123 — Ладугин Влас Алексеев
+    # ai: Л. 120-121, 122 об. – 123 — Ладугин Влас Алексеев
     household("5",
               member(1, person("Влас", "Алексеев", "Ладугин"), CensusRole.HEAD, age=63, comment="грамотный (дома у солдата)"),
               member(2, person("Матрона", "Иванова"), CensusRole.WIFE, age=55, origin="Черничка", comment="в источнике: род. в д. Черничка"),
@@ -74,18 +74,18 @@ census = census_records(
               member(10, person("Григорий"), CensusRole.SON, ref_member=3, age=7),
               member(11, person("Иван"), CensusRole.SON, ref_member=3, age=4),
               member(12, person("Мария"), CensusRole.DAUGHTER, ref_member=3, age=1),
-              page="120-121, 122об–123"),
+              page="120-121, 122об–123", reviewed=False),
 
-    # Л. 124-125 — Ладугин Кондратий Алексеев
+    # ai: Л. 124-125 — Ладугин Кондратий Алексеев
     household("6",
               member(1, person("Кондратий", "Алексеев", "Ладугин"), CensusRole.HEAD, age=63, marital_status=WIDOWER),
               member(2, person("Прохор"), CensusRole.SON, age=27, occupation="ломовой рабочий в казенном бору", comment="грамотный (дома у священника)"),
               member(3, person("Матрона", "Платонова"), CensusRole.WIFE, ref_member=2, age=27),
               member(4, person("Мария"), CensusRole.DAUGHTER, ref_member=2, age=6),
               member(5, person("Анна"), CensusRole.DAUGHTER, ref_member=2, age=2),
-              member(6, person("Алексей", "Васильев"), CensusRole.GRANDSON, ref_member=1, age=17, marital_status=SINGLE), page="124-125"),
+              member(6, person("Алексей", "Васильев"), CensusRole.GRANDSON, ref_member=1, age=17, marital_status=SINGLE), page="124-125", reviewed=False),
 
-    # Л. 150-151 — Ладугин Иосиф Савватеев
+    # ai: Л. 150-151 — Ладугин Иосиф Савватеев
     household("7",
               member(1, person("Иосиф", "Савватеев", "Ладугин"), CensusRole.HEAD, age=51, occupation="рубка леса в казенном бору", comment="грамотный (дома у солдата)"),
               member(2, person("Евдокия", "Алексеева"), CensusRole.WIFE, age=43),
@@ -94,9 +94,9 @@ census = census_records(
               member(5, person("Иван"), CensusRole.SON, age=12),
               member(6, person("Татьяна"), CensusRole.DAUGHTER, age=10),
               member(7, person("Агрипина"), CensusRole.DAUGHTER, age=8),
-              member(8, person("Мария"), CensusRole.DAUGHTER, age=1), page="150-151"),
+              member(8, person("Мария"), CensusRole.DAUGHTER, age=1), page="150-151", reviewed=False),
 
-    # Л. 160-161 — Гусев Федор Григорьев
+    # ai: Л. 160-161 — Гусев Федор Григорьев
     household("8",
               member(1, person("Федор", "Григорьев", "Гусев"), CensusRole.HEAD, age=47, occupation="рубка леса в казенном бору"),
               member(2, person("Надежда", "Меркулова"), CensusRole.WIFE, age=45),
@@ -107,15 +107,15 @@ census = census_records(
               member(7, person("Василий"), CensusRole.SON, age=12),
               member(8, person("Елена"), CensusRole.DAUGHTER, age=10),
               member(9, person("Евдокия", "Федорова"), CensusRole.WIFE, ref_member=3, age=20),
-              page="160-161"),
+              page="160-161", reviewed=False),
 
-    # Л. 170-171 — Ладугина Татьяна Евстратова
+    # ai: Л. 170-171 — Ладугина Татьяна Евстратова
     household("9",
               member(1, person("Татьяна", "Евстратова", "Ладугина"), CensusRole.HEAD, age=60, marital_status=WIDOW, occupation="повивальная бабка"),
               member(2, person("Евдокия", "Васильева", "Ладугина"), CensusRole.DAUGHTER, age=18, marital_status=SINGLE_FEMALE),
-              member(3, person("Ксения", "Васильева", "Ладугина"), CensusRole.DAUGHTER, age=16), page="170-171"),
+              member(3, person("Ксения", "Васильева", "Ладугина"), CensusRole.DAUGHTER, age=16), page="170-171", reviewed=False),
 
-    # Л. 196-197 — Ладугин Петр Ионов
+    # ai: Л. 196-197 — Ладугин Петр Ионов
     household("10",
               member(1, person("Петр", "Ионов", "Ладугин"), CensusRole.HEAD, age=34, occupation="приказчик в винной лавке", comment="грамотный (дома)"),
               member(2, person("Анна", "Елизарова"), CensusRole.WIFE, age=32),
@@ -123,40 +123,40 @@ census = census_records(
               member(4, person("Федор"), CensusRole.SON, age=12),
               member(5, person("Марья"), CensusRole.DAUGHTER, age=10),
               member(6, person("Анна"), CensusRole.DAUGHTER, age=6), page="196-197",
-              comment="семья в полном составе отсутствует – Нижегородская губ. Ардатовский у. винная лавка"),
+              comment="семья в полном составе отсутствует – Нижегородская губ. Ардатовский у. винная лавка", reviewed=False),
 
-    # Л. 212-213 — Гусев Иван Федоров
+    # ai: Л. 212-213 — Гусев Иван Федоров
     household("11",
               member(1, person("Иван", "Федоров", "Гусев"), CensusRole.HEAD, age=64, occupation="поденные заработки", comment="грамотный (дома)"),
               member(2, person("Мавра", "Дмитриева"), CensusRole.WIFE, age=62), page="212-213",
-              comment="семья в полном составе отсутствует – Ардатовский уезд завод Кулебаки"),
+              comment="семья в полном составе отсутствует – Ардатовский уезд завод Кулебаки", reviewed=False),
 
-    # Л. 214-215 — Гусев Павел Иванов
+    # ai: Л. 214-215 — Гусев Павел Иванов
     household("12",
               member(1, person("Павел", "Иванов", "Гусев"), CensusRole.HEAD, age=27, occupation="плетение корзин"),
-              member(2, person("Евфросиния", "Кириллова"), CensusRole.WIFE, age=27, origin="Казнево", comment="в источнике: род. в с. Казнево"), page="214-215"),
+              member(2, person("Евфросиния", "Кириллова"), CensusRole.WIFE, age=27, origin="Казнево", comment="в источнике: род. в с. Казнево"), page="214-215", reviewed=False),
 
-    # Л. 246-247 — Ладугин Андрей Иосифов
+    # ai: Л. 246-247 — Ладугин Андрей Иосифов
     household("13",
               member(1, person("Андрей", "Иосифов", "Ладугин"), CensusRole.HEAD, age=30, occupation="пильщик", comment="временно в отлучке; грамотный (дома у девицы)"),
               member(2, person("Анна", "Филиппова"), CensusRole.WIFE, age=29),
               member(3, person("Василий"), CensusRole.SON, age=7),
-              member(4, person("Елена"), CensusRole.DAUGHTER, age=1), page="246-247"),
+              member(4, person("Елена"), CensusRole.DAUGHTER, age=1), page="246-247", reviewed=False),
 
-    # Л. 268 об. – 269 — Гусев Александр Семенов
+    # ai: Л. 268 об. – 269 — Гусев Александр Семенов
     household("14",
               member(1, person("Александр", "Семенов", "Гусев"), CensusRole.HEAD, age=42, occupation="лесопромышленник в казенном бору", comment="грамотный (дома у девицы)"),
-              member(2, person("Мария", "Дорофеева"), CensusRole.WIFE, age=42), page="268об–269"),
+              member(2, person("Мария", "Дорофеева"), CensusRole.WIFE, age=42), page="268об–269", reviewed=False),
 
-    # Л. 276-277 — Гусев Филипп Григорьев
+    # ai: Л. 276-277 — Гусев Филипп Григорьев
     household("15",
               member(1, person("Филипп", "Григорьев", "Гусев"), CensusRole.HEAD, age=50, occupation="дроворуб", comment="грамотный (дома у солдата)"),
               member(2, person("Прасковья", "Андреева"), CensusRole.WIFE, age=42, origin="Окшово", comment="в источнике: род. в с. Окшово"),
               member(3, person("Василий"), CensusRole.SON, age=17, marital_status=SINGLE, comment="грамотный (дома у девицы)"),
               member(4, person("Алексей"), CensusRole.SON, age=16),
-              member(5, person("Надежда"), CensusRole.DAUGHTER, age=9), page="276-277"),
+              member(5, person("Надежда"), CensusRole.DAUGHTER, age=9), page="276-277", reviewed=False),
 
-    # Л. 290-291 — Гусев Феодор Иванов
+    # ai: Л. 290-291 — Гусев Феодор Иванов
     household("16",
               member(1, person("Феодор", "Иванов", "Гусев"), CensusRole.HEAD, age=37, occupation="лесной сторож"),
               member(2, person("Анна", "Ульянова"), CensusRole.WIFE, age=36),
@@ -165,9 +165,9 @@ census = census_records(
               member(5, person("Марья", "Федорова"), CensusRole.DAUGHTER, age=8, origin="Ардатовский уезд", comment="в источнике: род. в Ардатовском уезде"),
               member(6, person("Елена", "Федорова"), CensusRole.DAUGHTER, age=7),
               member(7, person("Александра", "Федорова"), CensusRole.DAUGHTER, age=6), page="290-291",
-              comment="семья в полном составе отсутствует – Ардатовский уезд, казенная дача"),
+              comment="семья в полном составе отсутствует – Ардатовский уезд, казенная дача", reviewed=False),
 
-    # Л. 292-293, 294 об. – 295 — Гусев Дмитрий Ксенофонтов
+    # ai: Л. 292-293, 294 об. – 295 — Гусев Дмитрий Ксенофонтов
     household("17",
               member(1, person("Дмитрий", "Ксенофонтов", "Гусев"), CensusRole.HEAD, age=63, occupation="пчеловодство"),
               member(2, person("Феврония", "Афонасьева"), CensusRole.WIFE, age=52, comment="приписана к селу Окшово"),
@@ -187,13 +187,13 @@ census = census_records(
                      comment="проживает с. Урваново; грамотный (в народной школе)"),
               member(13, person("Егор", "Степанов", "Кузьмин"), CensusRole.LODGER, age=18,
                      occupation="портной подмастерье", destination="Урваново",
-                     comment="проживает с. Урваново; грамотный (в народной школе)"), page="292-293, 294об–295"),
+                     comment="проживает с. Урваново; грамотный (в народной школе)"), page="292-293, 294об–295", reviewed=False),
 
-    # Л. 320-321 — Гусева Анна Григорьева
+    # ai: Л. 320-321 — Гусева Анна Григорьева
     household("18",
               member(1, person("Анна", "Григорьева", "Гусева"), CensusRole.HEAD, age=46, marital_status=SINGLE_FEMALE,
                      occupation="сучит восковые свечи", comment="раскольница; грамотная (дома у девицы)"),
-              page="320-321"),
+              page="320-321", reviewed=False),
 
     document_type="1-я всеобщая перепись",
     document_type_genitive="1-й всеобщей переписи",

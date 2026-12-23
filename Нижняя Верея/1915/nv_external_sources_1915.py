@@ -2,7 +2,7 @@ from verso.ru.dsl import (EventDate, Month, WwiDocumentType, external_source_rec
                           wwi_record)
 from verso.ru.dsl.marital_status import MARRIED, SINGLE
 
-# WWI participant records from gwar.mil.ru («Памяти героев Великой войны»).
+# ai: WWI participant records from gwar.mil.ru («Памяти героев Великой войны»).
 nv_external_sources_1915 = external_source_records(
     "Нижняя Верея",
     wwi_record(
@@ -18,26 +18,26 @@ nv_external_sources_1915 = external_source_records(
         fund="Ф. 16196 — Особое делопроизводство по сбору и регистрации сведений о выбывших за смертью, ранами и без вести (1914–1918)",
         inventory="Оп. 1, Именные списки потерь солдат и офицеров 1914–1918 (по полкам и бригадам)",
         case="Д. 43, Именные списки 10-го гренадерского Малороссийского полка",
-        # Re-host the scanned casualty-list page (gwar CDN
-        # SpiskiPoter/16196/1/43/00000031.jpg) — Git LFS, present via filebase64.
-        scan_file="scans/wwi_panteleev_1915.jpg",
+        # ai: Re-host the scanned casualty-list page (gwar CDN
+        # ai: SpiskiPoter/16196/1/43/00000031.jpg) — Git LFS, present via filebase64.
+        scan_file="scans/wwi_panteleev_1915.jpg", reviewed=False,
     ),
     wwi_record(
         person("Алексѣй", "Филипповъ", "Гусевъ", residence="Нижняя Верея"),
         source_url="https://gwar.mil.ru/heroes/chelovek_gospital545998/",
         rank="рядовой",
         military_unit="284-й пехотный Венгровский полк",
-        # «умер» → fatal: emits a death event dated to «Дата выбытия».
+        # ai: «умер» → fatal: emits a death event dated to «Дата выбытия».
         casualty_reason="умер",
         date=EventDate(1915, Month.SEPTEMBER, 20),
         document_type=WwiDocumentType.CASUALTY_CARD_LOWER,
         archive="РГВИА",
         fund="Картотека бюро учёта потерь в Первой мировой войне (офицеров и солдат)",
         archive_location="Шкаф без номера, ящик 888-Г",
-        # Re-host the scanned hospital card (gwar CDN
-        # KartotekaPoter/00000888_G/00001307.jpg) — Git LFS, present via filebase64.
+        # ai: Re-host the scanned hospital card (gwar CDN
+        # ai: KartotekaPoter/00000888_G/00001307.jpg) — Git LFS, present via filebase64.
         scan_file="scans/wwi_gusev_aleksej_1915.jpg",
-        comment="Место захоронения — г. Ровно.",
+        comment="Место захоронения — г. Ровно.", reviewed=False,
     ),
     wwi_record(
         person("Павелъ", "Ѳедоровъ", "Фроловъ", residence="Нижняя Верея"),
@@ -52,7 +52,7 @@ nv_external_sources_1915 = external_source_records(
         fund="Ф. 16196 — Особое делопроизводство по сбору и регистрации сведений о выбывших за смертью, ранами и без вести (1914–1918)",
         inventory="Оп. 1, Именные списки потерь солдат и офицеров 1914–1918 (по полкам и бригадам)",
         case="Д. 365, Списки потерь солдат 191 пехотного Ларго-Кагульского полка",
-        scan_file="scans/wwi_frolov_pavel_1915.jpg",
+        scan_file="scans/wwi_frolov_pavel_1915.jpg", reviewed=False,
     ),
     wwi_record(
         person("Ѳедоръ", "Ѳедоровъ", "Сусловъ", residence="Нижняя Верея", occupation="приказчик"),
@@ -60,7 +60,7 @@ nv_external_sources_1915 = external_source_records(
         rank="рядовой",
         military_unit="61-й пехотный Владимирский полк",
         marital_status=MARRIED,
-        age=25,  # → birth year derived: 1915 − 25 = 1890
+        age=25,  # ai: → birth year derived: 1915 − 25 = 1890
         casualty_reason="сквозное пулевое ранение затылка",
         date=EventDate(1915, Month.JUNE, 6),
         document_type=WwiDocumentType.WOUNDED_NOTICE,
@@ -70,7 +70,7 @@ nv_external_sources_1915 = external_source_records(
         fund="Картотека бюро учёта потерь в Первой мировой войне (офицеров и солдат)",
         archive_location="Шкаф без номера, ящик 4428-С",
         scan_file="scans/wwi_suslov_fedor_1915.jpg",
-        comment="грамотный"
+        comment="грамотный", reviewed=False
     ),
     wwi_record(
         person("Иванъ", "Андреевъ", "Микулинъ", residence="Старая Верея"),
@@ -85,7 +85,7 @@ nv_external_sources_1915 = external_source_records(
         fund="Ф. 16196 — Особое делопроизводство по сбору и регистрации сведений о выбывших за смертью, ранами и без вести (1914–1918)",
         inventory="Оп. 1, Именные списки потерь солдат и офицеров 1914–1918 (по полкам и бригадам)",
         case="Д. 293, Именные списки потерь солдат 147 пехотного Самарского полка",
-        scan_file="scans/wwi_mikulin_ivan_1915.jpg",
+        scan_file="scans/wwi_mikulin_ivan_1915.jpg", reviewed=False,
     ),
     wwi_record(
         person("Николай", "Васильевъ", "Мудриловъ", residence="Нижняя Верея"),
@@ -101,7 +101,7 @@ nv_external_sources_1915 = external_source_records(
         inventory="Оп. 1, Именные списки потерь солдат и офицеров 1914–1918 (по полкам и бригадам)",
         case="Д. 293, Именные списки потерь солдат 147 пехотного Самарского полка",
         scan_file="scans/wwi_mudrilov_nikolaj_1915.jpg",
-        comment="В том же списке потерь 147-го пех. Самарского полка (л. 370) — Ивановъ Михаилъ Григорьевъ из Старой Вереи.",
+        comment="В том же списке потерь 147-го пех. Самарского полка (л. 370) — Ивановъ Михаилъ Григорьевъ из Старой Вереи.", reviewed=False,
     ),
     wwi_record(
         person("Михаилъ", "Григорьевъ", "Ивановъ", residence="Старая Верея"),
@@ -117,7 +117,7 @@ nv_external_sources_1915 = external_source_records(
         inventory="Оп. 1, Именные списки потерь солдат и офицеров 1914–1918 (по полкам и бригадам)",
         case="Д. 293, Именные списки потерь солдат 147 пехотного Самарского полка",
         scan_file="scans/wwi_ivanov_mihail_1915.jpg",
-        comment="В том же списке потерь 147-го пех. Самарского полка (л. 370) — Мудриловъ Николай Васильевъ из Нижней Вереи.",
+        comment="В том же списке потерь 147-го пех. Самарского полка (л. 370) — Мудриловъ Николай Васильевъ из Нижней Вереи.", reviewed=False,
     ),
     wwi_record(
         person("Василий", "Михайловичъ", "Витушкинъ", residence="Старая Верея"),
@@ -132,7 +132,7 @@ nv_external_sources_1915 = external_source_records(
         archive="РГВИА",
         fund="Картотека бюро учёта потерь в Первой мировой войне (офицеров и солдат)",
         archive_location="Шкаф без номера, ящик 535-В",
-        scan_file="scans/wwi_vitushkin_vasilij_1915.jpg",
+        scan_file="scans/wwi_vitushkin_vasilij_1915.jpg", reviewed=False,
     ),
     wwi_record(
         person("Петръ", "Самуиловъ", "Ивановъ", residence="Старая Верея", occupation="чернорабочий"),
@@ -140,7 +140,7 @@ nv_external_sources_1915 = external_source_records(
         rank="рядовой",
         military_unit="197 Самарский полк",
         marital_status=MARRIED,
-        age=36,  # → birth year derived: 1915 − 36 = 1879
+        age=36,  # ai: → birth year derived: 1915 − 36 = 1879
         casualty_reason="рана указательного пальца правой руки",
         date=EventDate(1915, Month.JULY, 17),
         document_type=WwiDocumentType.WOUNDED_NOTICE,
@@ -149,7 +149,7 @@ nv_external_sources_1915 = external_source_records(
         archive="РГВИА",
         fund="Картотека бюро учёта потерь в Первой мировой войне (офицеров и солдат)",
         archive_location="Шкаф без номера, ящик 1305-И",
-        scan_file="scans/wwi_ivanov_petr_1915.jpg",
+        scan_file="scans/wwi_ivanov_petr_1915.jpg", reviewed=False,
     ),
     wwi_record(
         person("Яковъ", "Сергѣевъ", "Шамовъ", residence="Нижняя Верея"),
@@ -157,7 +157,7 @@ nv_external_sources_1915 = external_source_records(
         rank="рядовой",
         military_unit="104-й Устюжский полк",
         marital_status=MARRIED,
-        age=27,  # → birth year derived: 1915 − 27 = 1888
+        age=27,  # ai: → birth year derived: 1915 − 27 = 1888
         casualty_reason="ранен пулей верхн. конечности",
         date=EventDate(1915, Month.AUGUST, 6),
         document_type=WwiDocumentType.WOUNDED_NOTICE,
@@ -166,7 +166,7 @@ nv_external_sources_1915 = external_source_records(
         fund="Картотека бюро учёта потерь в Первой мировой войне (офицеров и солдат)",
         archive_location="Шкаф без номера, ящик 3886-Ш",
         scan_file="scans/wwi_shamov_jakov_1915.jpg",
-        comment="грамотный",
+        comment="грамотный", reviewed=False,
     ),
     wwi_record(
         person("Василій", "Яковлевичъ", "Пантелѣевъ", residence="Нижняя Верея"),
@@ -182,7 +182,7 @@ nv_external_sources_1915 = external_source_records(
         fund="Ф. 16196 — Особое делопроизводство по сбору и регистрации сведений о выбывших за смертью, ранами и без вести (1914–1918)",
         inventory="Оп. 1, Именные списки потерь солдат и офицеров 1914–1918 (по полкам и бригадам)",
         case="Д. 175, Именные списки потерь солдат и офицеров 68 лейб-пехотного Бородинского полка",
-        scan_file="scans/wwi_panteleev_vasilij_1915.jpg",
+        scan_file="scans/wwi_panteleev_vasilij_1915.jpg", reviewed=False,
     ),
     wwi_record(
         person("Александръ", "Алексѣевъ", "Макаровъ", residence="Нижняя Верея", occupation="портной"),
@@ -190,7 +190,7 @@ nv_external_sources_1915 = external_source_records(
         rank="рядовой",
         military_unit="11-й пехотный Псковский полк",
         marital_status=MARRIED,
-        age=26,  # → birth year derived: 1915 − 26 = 1889
+        age=26,  # ai: → birth year derived: 1915 − 26 = 1889
         casualty_reason="болезнь ушей",
         date=EventDate(1915, Month.SEPTEMBER, 27),
         document_type=WwiDocumentType.WOUNDED_NOTICE,
@@ -198,6 +198,6 @@ nv_external_sources_1915 = external_source_records(
         fund="Картотека бюро учёта потерь в Первой мировой войне (офицеров и солдат)",
         archive_location="Шкаф без номера, ящик 2080-М",
         scan_file="scans/wwi_makarov_aleksandr_1915.jpg",
-        comment="грамотен",
+        comment="грамотен", reviewed=False,
     ),
 )

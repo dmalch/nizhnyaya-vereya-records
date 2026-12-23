@@ -9,7 +9,7 @@ nizhnyaya_vereya_deaths_1915 = death_records(
     *page("29 об",
           *death_month(Month.FEBRUARY,
                        death(1, Gender.FEMALE, 25, 28,
-                             deceased=person("Параскева", "Савватеева", last_name_orig="Гусева")),
+                             deceased=person("Параскева", "Савватеева", last_name_orig="Гусева"), reviewed=False),
                        ),
           ),
     defaults=RecordDefaults(

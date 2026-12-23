@@ -11,7 +11,7 @@ nizhnyaya_vereya_deaths_1916 = death_records(
                        death(1, Gender.FEMALE, 9, 11,
                              deceased=person("Александра"), age=1,
                              relatives=[relative(person("Павел", "Иоаннов", last_name_orig="Гусев"), Relationship.FATHER)],
-                             cause_of_death=WEAKNESS),
+                             cause_of_death=WEAKNESS, reviewed=False),
                        ),
           ),
     defaults=RecordDefaults(

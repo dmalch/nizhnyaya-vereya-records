@@ -2,4 +2,5 @@
 records/
 __pycache__/
 *.egg-info/
+.verso/
 _site/
