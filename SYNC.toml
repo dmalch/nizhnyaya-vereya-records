@@ -1,9 +1,9 @@
 # Последняя выгрузка из рабочего репозитория; files — всё, что вправе лежать в этом дереве.
 schema = 1
-source_commit = "e1067480ed41552f6a91878738040813dd5828b9"
-made_at = "2026-12-25T18:35:11+00:00"
-verso_tag = "v0.1.91"
-verso_commit = "70c85cd55fae643dcf415287e76b2ff07490648d"
+source_commit = "f576a3e750ae1066e57c55b52ca2dbc8d5bfcdde"
+made_at = "2026-12-27T10:27:15+00:00"
+verso_tag = "v0.1.95"
+verso_commit = "037a9810133e9c109f88b6a280d2eac8faaa65fd"
 dsl_files = 92
 files = [
   ".github/workflows/ci.yml",
@@ -125,6 +125,7 @@ files = [
   "Нижняя Верея/docs/naming.md",
   "Нижняя Верея/docs/places.md",
   "Нижняя Верея/docs/timeline.md",
+  "Нижняя Верея/persons/_bez_familii.py",
   "Нижняя Верея/persons/arhangelskij.py",
   "Нижняя Верея/persons/frolov.py",
   "Нижняя Верея/persons/gusev.py",
@@ -183,9 +184,11 @@ persons = [
   "anna_vasilevna_ladugina",
   "anna_vasilevna_ladugina_2",
   "anna_vladimirovna",
+  "avraam_dorofeevich",
   "boris_avraamovich_gusev",
   "dmitrij_fedorovich_gusev",
   "dmitrij_ksenofontovich_gusev",
+  "efim_avraamovich",
   "efim_maksimovich_gusev",
   "efrosinija_kirillovna_guseva",
   "ekaterina_grigorevna_ladugina",
@@ -199,6 +202,7 @@ persons = [
   "evdokija_alekseevna_ladugina",
   "evdokija_fedorovna_guseva",
   "evdokija_ilinichna_guseva",
+  "evdokija_ivanovna_1753",
   "evdokija_ivanovna_guseva",
   "evdokija_jakovlevna_guseva",
   "evdokija_longinovna_guseva",
@@ -211,6 +215,7 @@ persons = [
   "gavriil_dmitrievich_komarov",
   "grigorij_vladimirovich_ladugin",
   "iosif_savvatievich_ladugin",
+  "ippolit_efimovich_gusev",
   "ivan_adrianovich_gusev",
   "ivan_andreevich_ladugin_2",
   "ivan_andreevich_ladugin_3",
@@ -220,13 +225,17 @@ persons = [
   "ivan_fedorovich_gusev_1833",
   "ivan_ionovich_ladugin",
   "ivan_iosifovich_ladugin",
+  "ivan_polievktovich_gusev",
   "ivan_semenovich_gusev",
   "ivan_vasilevich_gusev",
   "ivan_vasilevich_gusev_2",
   "ivan_vasilevich_gusev_3",
   "ivan_vasilevich_gusev_4",
   "kondratij_alekseevich",
+  "ksenija_leontievna_guseva",
+  "ksenofont_ivanovich_gusev",
   "leontij_savvatievich_ladugin",
+  "maksim_avraamovich",
   "marija_dorofeevna_guseva",
   "marija_erofeevna_ladugina",
   "marija_fedorovna_guseva_1912",
@@ -250,6 +259,7 @@ persons = [
   "nikolaj_mineevich_frolov",
   "nikolaj_timofeevich_ladugin",
   "olga_petrovna_guseva",
+  "pantelejmon_andreevich",
   "pavel_adrianovich_gusev",
   "pavel_ionovich_ladugin",
   "pavel_ivanovich_gusev",
@@ -264,8 +274,10 @@ persons = [
   "petr_iosifovich_ladugin",
   "petr_pavlovich_gusev",
   "petr_semenovich_gusev",
+  "polievkt_avraamovich",
   "praskovja__ladugina",
   "praskovja_ladugina",
+  "praskovja_pamfilovna_guseva",
   "praskovja_porf_guseva",
   "praskovja_savvatievna_guseva",
   "prohor_kondratevich_ladugin",

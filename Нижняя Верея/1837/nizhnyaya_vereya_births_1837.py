@@ -2,7 +2,7 @@ from verso.ru.dsl import (Gender, Month, RecordDefaults, birth, birth_month, bir
                           person)
 from verso.ru.dsl.statuses import (KAZENNYJ_PEASANT_FEMALE, KAZENNYJ_PEASANT_LEGAL_WIFE,
                                    KAZENNYJ_PEASANT_MAIDEN, KAZENNYJ_PEASANT_MALE,
-                                   KAZENNYJ_PEASANT_WIDOW)
+                                   KAZENNYJ_PEASANT_WIDOW, KAZENNYJ_PEASANT_WIFE)
 
 # ai: Метрическая книга Успенской церкви с. ШИМОРСКОГО за 1837 г., часть первая — записи
 # ai: «Казеннаго вѣдомства деревни Нижней Верьи». **ГАВО ф. 556 оп. 106 д. 611, лл. 141–162об**
@@ -49,14 +49,15 @@ nizhnyaya_vereya_births_1837 = birth_records(
           ),
     *page("143об",
           *birth_month(Month.FEBRUARY,
-                       # ai: «Иванъ Гуровъ» — ср. «Авивъ Гуровъ» МК 1839 (№ 35 ж). ⚠ Кумъ «Назаръ? Ивановъ» —
-                       # ai: имя перечитать
+                       # ai: «Иванъ Гуревъ» — сынъ Гурія Петрова (ИР 1838, двор 339); братъ его — «Авивъ Гуровъ» МК 1839
+                       # ai: (№ 35 ж), кума Ульяна — дочь Авива. Отчество отца и воспріемники — по вычитке 26.12.2026.
+                       # ai: Мать на листе ясно «Степанова», в ИР 1838 — Савина, в РС-10 1857 — Савельева
                        birth(14, Gender.MALE, 1, 2,
                              child=person("Ѳеодоръ"),
-                             father=person("Иванъ", "Гуровъ"),
+                             father=person("Иванъ", "Гуревъ"),
                              mother=person("Авдотья", "Степанова"),
-                             god_parent1=person("Назаръ", "Ивановъ"),
-                             god_parent2=person("Ульяна", "Яковлева", status=KAZENNYJ_PEASANT_MAIDEN)),
+                             god_parent1=person("Никита", "Ивановъ"),
+                             god_parent2=person("Ульяна", "Авивова", status=KAZENNYJ_PEASANT_MAIDEN)),
                        ),
           ),
     *page("150",
@@ -96,13 +97,16 @@ nizhnyaya_vereya_births_1837 = birth_records(
           ),
     *page("161об",
           *birth_month(Month.DECEMBER,
-                       # ai: «Силанъ Аврамовъ» — тот же, что в 1839 г. (№ 107 ж), но жена там «Ирина Корнилова».
-                       # ai: ⚠ Имя младенца «Спиридонъ/Стефанъ» и воспріемники («Алексѣй? Григорьевъ? и жена Ѳекла?
-                       # ai: Харитонова») — перечитать
+                       # ai: «Силантій Абрамовъ» — онъ же «Силанъ Аврамовъ» МК 1839 (№ 107 ж) и «Сила» ИР 1838 (двор 338);
+                       # ai: жена всюду Ѳекла Корнилова. Имена — по вычитке 26.12.2026. Кума Гликерія Харитонова — жена
+                       # ai: Мины, брата Силы; кумъ Денисъ — из двора 326. ⚠ Стефану в ИР 1838 «1 год 4 мес», а по этой
+                       # ai: записи должно быть около полугода
                        birth(142, Gender.MALE, 12, 13,
-                             child=person("Спиридонъ"),
-                             father=person("Силанъ", "Аврамовъ"),
-                             mother=person("Ксенія", "Корнильева")),
+                             child=person("Стефанъ"),
+                             father=person("Силантій", "Абрамовъ"),
+                             mother=person("Ѳекла", "Корнилова"),
+                             god_parent1=person("Денисъ", "Григорьевъ"),
+                             god_parent2=person("Гликерія", "Харитонова", status=KAZENNYJ_PEASANT_WIFE)),
                        ),
           ),
     defaults=DEFAULTS,
