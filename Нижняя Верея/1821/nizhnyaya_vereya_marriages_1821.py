@@ -1,6 +1,6 @@
 from verso.ru.dsl import (Month, RecordDefaults, marriage, marriage_month, marriage_records, page,
                           person)
-from verso.ru.dsl.statuses import (KAZENNYJ_PEASANT_DAUGHTER_MAIDEN, KAZENNYJ_PEASANT_FEMALE,
+from verso.ru.dsl.statuses import (KAZENNYJ_PEASANT_FEMALE, KAZENNYJ_PEASANT_GIRL,
                                    KAZENNYJ_PEASANT_MALE, KAZENNYJ_PEASANT_SON)
 
 # ai: Метрическая книга Николаевской церкви с. Степанькова за 1821 г., часть вторая.
@@ -8,7 +8,7 @@ from verso.ru.dsl.statuses import (KAZENNYJ_PEASANT_DAUGHTER_MAIDEN, KAZENNYJ_PE
 # ai: Часть вторая — 9 венчаній, ведомость сходится. НВ в начале XIX в. — приход Степанькова
 # ai: (см. `../ARCHIVES.md`). Взята одна запись — рода Гусевых.
 # ai:
-# ai: reviewed=False: найдено при сплошном чтении года (агент), запись перечитана по скану.
+# ai: Найдено при сплошном чтении года (агент), запись перечитана по скану; вычитано владельцем 28.12.2026.
 
 DEFAULTS = RecordDefaults(residence="Нижняя Верея", status_male=KAZENNYJ_PEASANT_MALE,
                           status_female=KAZENNYJ_PEASANT_FEMALE)
@@ -22,16 +22,15 @@ nizhnyaya_vereya_marriages_1821 = marriage_records(
                           # ai: «…Казеннаго вѣдомства деревни Нижней Вѣри крестьянской сынъ Ксенофонтъ Ивановъ того жъ
                           # ai: вѣдомства деревни Коннова съ крестьянскою дѣвкою Соломеею Максимовою по добровольному
                           # ai: ихъ и родителей ихъ согласію… оба 1-мъ бракомъ». Поручители «тоя деревни крестьяне
-                          # ai: Анисимъ Семеновъ и Андрей Ивановъ». ⓘ Невѣста, как и Аксинья Леонтьева в 1819 г., —
-                          # ai: изъ Конново
+                          # ai: Ананій Семеновъ и Авдей Ивановъ». ⓘ Невѣста, как и Аксинья Леонтьева в 1819 г., —
+                          # ai: изъ Конново. Поручители прежде читались «Анисимъ» и «Андрей» (вычитка 28.12.2026)
                           marriage(2, 30,
                                    groom=person("Ксенофонтъ", "Ивановъ", status=KAZENNYJ_PEASANT_SON),
-                                   bride=person("Соломея", "Максимова", status=KAZENNYJ_PEASANT_DAUGHTER_MAIDEN, residence="Конново"),
+                                   bride=person("Соломея", "Максимова", status=KAZENNYJ_PEASANT_GIRL, residence="Конново"),
                                    groom_marriage_num=1, bride_marriage_num=1,
-                                   witness1=person("Анисимъ", "Семеновъ"),
-                                   witness2=person("Андрей", "Ивановъ")),
+                                   witness1=person("Ананій", "Семеновъ"),
+                                   witness2=person("Авдей", "Ивановъ")),
                           ),
           ),
     defaults=DEFAULTS,
-    reviewed=False,
 )

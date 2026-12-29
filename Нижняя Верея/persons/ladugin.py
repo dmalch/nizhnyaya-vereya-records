@@ -1,5 +1,5 @@
 # ai: Нижняя Верея: какие записи — об одном человеке.
-from verso.ru.dsl.persons import Date, Death, Known, Name, Reject, mention, person
+from verso.ru.dsl.persons import Birth, Date, Death, Known, Name, Reject, implied, mention, person
 
 # ai: В рождении 1910 года отчество неразборчиво.
 person("tatjana_fedorovna_ladugina",
@@ -158,10 +158,14 @@ person("vasilij_andreevich_ladugin_2",
        mention("r1:Нижняя Верея/2800-1-14/1912/birth/m10/child", "vasilij_andreevich_ladugin"),
        mention("r1:Нижняя Верея/2800-1-14/1913/death/m4/deceased", "vasilij_andreevich_ladugin"))
 
+# ai: Сын Алексея Никитина: 3 недели в сказке 1834 года (семья 33), 23 года 6 мес — в сказке 1857-го (семья 35).
+# ai: Из возраста 1857 года выходил май 1834-го, позже самой сказки 1834 года, поэтому рождение закреплено годом.
 person("kondratij_alekseevich",
+       mention("r1:Нижняя Верея/301-5-495/1834/household/33/member4", "kondratij_alekseevich"),
        mention("r1:Нижняя Верея/301-5-787/1857/household/35/member2", "kondratij_alekseevich"),
        mention("r1:Нижняя Верея/433-1-129/1897/household/6/member1", "kondratij_alekseevich_ladugin"),
-       mention("r1:Нижняя Верея/2800-1-14/1911/death/m1/deceased", "kondratij_alekseevich_ladugin"))
+       mention("r1:Нижняя Верея/2800-1-14/1911/death/m1/deceased", "kondratij_alekseevich_ladugin"),
+       fixed=[Birth(Date(1834, circa=True))])
 
 person("vlas_alekseevich",
        mention("r1:Нижняя Верея/301-5-787/1857/household/35/member5", "vlas_alekseevich"),
@@ -417,3 +421,37 @@ person("nikolaj_timofeevich_ladugin",
 person("aleksandra_andreevna_ladugina_1904",
        mention("r1:Нижняя Верея/2800-1-14/1904/birth/f2/child", "aleksandra_andreevna_ladugina"),
        mention("r1:Нижняя Верея/2800-1-14/1906/death/f6/deceased", "aleksandra_andreevna"))
+
+# ai: Сын Никиты Сергеева: 20½ лет в сказке 1834 года (семья 33); в сказке 1857 года (семья 35) ему 43 года 11 мес (р. около 1813–1814), «Алексея Никитина
+# ai: брат»; Варвара Силантьева названа его второй женой, а сын Василий — «от первой жены». Первая — Татьяна
+# ai: Алексеева, с которой он венчан в январе 1830 года. По сказке жениху около 16 лет; другого Савватея
+# ai: Никитина в прочитанных книгах деревни нет. Родился, вероятно, в Степанькове: семья перечислена
+# ai: оттуда в 1828 году (сказка 1834 года, семья 33); метрика не найдена.
+person("savvatij_nikitich",
+       mention("r1:Нижняя Верея/556-106-524/1830/marriage/3/groom", "savvatij_nikitich"),
+       mention("r1:Нижняя Верея/301-5-495/1834/household/33/member5", "savvatij_nikitich"),
+       mention("r1:Нижняя Верея/301-5-787/1857/household/35/member7", "savvatij_nikitich"),
+       fixed=[Birth(place="Степаньково")])
+
+# ai: Брат Савватея: 32 года в сказке 1834 года (семья 33), 55 лет — в сказке 1857-го (семья 35), где он глава. Поручитель на
+# ai: венчании Савватея в 1830 году; родство там не названо, но другого Алексея Никитина в прочитанных
+# ai: книгах деревни нет.
+person("aleksej_nikitich",
+       mention("r1:Нижняя Верея/556-106-524/1830/marriage/3/witness2", "aleksej_nikitich"),
+       mention("r1:Нижняя Верея/301-5-495/1834/household/33/member2", "aleksej_nikitich"),
+       mention("r1:Нижняя Верея/301-5-787/1857/household/35/member1", "aleksej_nikitich"))
+
+# ai: Отец Алексея и Савватея. Сказка 1857 года (семья 35) знает его только по отчеству сыновей, сказка 1834-го
+# ai: (семья 33) называет: «Никита Сергѣевъ», перечислен из Степанькова в 1828 году, умер в 1829-м. Возраста сказка
+# ai: не даёт. В метрике Степанькова 30 января 1830 года умер «деревни Нижней Вѣрьи крестьянинъ Никита Сергеевъ»,
+# ai: 68 лет (556-106-524, л. 804, № 4; в DSL ещё нет) — вероятно, он; год в сказке тогда неточен. Возраст сходится с
+# ai: Никитой Сергеевым из Степанькова в сказке 1811 года (двор 30): там ему 49.
+person("nikita_sergeevich",
+       mention("r1:Нижняя Верея/301-5-495/1834/household/33/member1", "nikita_sergeevich"),
+       implied("r1:Нижняя Верея/301-5-787/1857/household/35", "head", "aleksej_nikitich"))
+
+# ai: Первая жена Савватея Никитина: невеста 1830 года, девица из Коннова; в сказке 1834 года ей 19 лет, то есть
+# ai: в год венчания около 15.
+person("tatjana_alekseevna",
+       mention("r1:Нижняя Верея/556-106-524/1830/marriage/3/bride", "tatjana_alekseevna"),
+       mention("r1:Нижняя Верея/301-5-495/1834/household/33/member9", "tatjana"))

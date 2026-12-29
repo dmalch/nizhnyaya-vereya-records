@@ -20,6 +20,7 @@ person("aleksandr_semenovich_gusev",
 # ai: имя что-то значило само по себе. Не путать с `ivan_fedorovich_gusev`, сыном Фёдора Григорьева,
 # ai: р. 1879.
 person("ivan_fedorovich_gusev_1833",
+       mention("r1:Нижняя Верея/301-5-495/1834/household/18/member8", "ivan_fedorovich"),
        mention("r1:Нижняя Верея/301-5-787/1857/household/18/member17", "ivan_fedorovich"),
        mention("r1:Нижняя Верея/433-1-129/1897/household/11/member1", "ivan_fedorovich_gusev"),
        mention("r1:Нижняя Верея/2800-1-14/1912/death/m1/deceased", "ivan_fedorovich_gusev"))
@@ -172,8 +173,9 @@ person("petr_pavlovich_gusev",
        mention("r1:Нижняя Верея/2800-1-14/1912/birth/m4/child", "petr_pavlovich_gusev"),
        mention("r1:Нижняя Верея/2800-1-14/1913/death/m5/deceased", "petr_pavlovich_gusev"))
 
-# ai: Фамилия в сказке 1857 года — «Гусов».
+# ai: Фамилия в сказке 1857 года — «Гусов». В сказке 1834 года (семья 16) ему 3 года.
 person("semen_ippolitovich_gusev",
+       mention("r1:Нижняя Верея/301-5-495/1834/household/16/member4", "semen_ippolitovich"),
        mention("r1:Нижняя Верея/301-5-787/1857/household/17/member9", "semen_ippolitovich_gusov"),
        mention("r1:Нижняя Верея/2800-1-14/1893/birth/f6/father", "semen_ippolitovich_gusev"),
        mention("r1:Нижняя Верея/2800-1-14/1895/birth/f6/father", "semen_ippolitovich_gusev"),
