@@ -1,10 +1,10 @@
 # Последняя выгрузка из рабочего репозитория; files — всё, что вправе лежать в этом дереве.
 schema = 1
-source_commit = "c318556cb999f09e274e73ff0b068f64aa4a5b9b"
-made_at = "2026-12-29T00:09:16+00:00"
-verso_tag = "v0.1.99"
-verso_commit = "ea7f34ba1ca0a42c270c04a6c5daff5b3b5e3153"
-dsl_files = 92
+source_commit = "681d6f5235466f74ae13b911fac3c29b7eac9dba"
+made_at = "2026-12-31T15:25:57+00:00"
+verso_tag = "v0.1.104"
+verso_commit = "119eea500273a5d8536060046c63d2711d080b6c"
+dsl_files = 94
 files = [
   ".github/workflows/ci.yml",
   ".gitignore",
@@ -38,6 +38,8 @@ files = [
   "Нижняя Верея/1835/nizhnyaya_vereya_deaths_1835.py",
   "Нижняя Верея/1835/nizhnyaya_vereya_marriages_1835.py",
   "Нижняя Верея/1836/nizhnyaya_vereya_births_1836.py",
+  "Нижняя Верея/1836/nizhnyaya_vereya_deaths_1836.py",
+  "Нижняя Верея/1836/nizhnyaya_vereya_deaths_1836_shimorskoe.py",
   "Нижняя Верея/1837/nizhnyaya_vereya_births_1837.py",
   "Нижняя Верея/1837/nizhnyaya_vereya_deaths_1837.py",
   "Нижняя Верея/1837/nizhnyaya_vereya_marriages_1837.py",
@@ -170,6 +172,7 @@ persons = [
   "andrej_iosifovich_ladugin",
   "andrej_leontievich_ladugin",
   "andrej_pavlovich_ladugin",
+  "andrej_tihonovich",
   "andrej_vladimirovich_ladugin",
   "anisja_grigorevna_guseva",
   "anna_filippovna_ladugina",
@@ -200,6 +203,7 @@ persons = [
   "ekaterina_grigorevna_ladugina",
   "ekaterina_ivanovna_guseva_1909",
   "ekaterina_pavlovna_guseva",
+  "ekaterina_savvichna",
   "elena_alekseevna",
   "elena_andreevna_ladugina",
   "elena_fedorovna_guseva",
@@ -233,6 +237,7 @@ persons = [
   "ivan_andreevich_ladugin_3",
   "ivan_antonovich_gusev",
   "ivan_dmitrievich_gusev",
+  "ivan_eremeevich",
   "ivan_fedorovich_gusev",
   "ivan_fedorovich_gusev_1833",
   "ivan_ionovich_ladugin",
@@ -245,9 +250,11 @@ persons = [
   "ivan_vasilevich_gusev_4",
   "kondratij_alekseevich",
   "ksenija_leontievna_guseva",
+  "ksenija_stepanovna",
   "ksenofont_ivanovich_gusev",
   "leontij_savvatievich_ladugin",
   "maksim_avraamovich",
+  "marfa_ananievna",
   "marija_avdeevna_guseva",
   "marija_dorofeevna_guseva",
   "marija_erofeevna_ladugina",
@@ -259,6 +266,7 @@ persons = [
   "marija_vasilevna_guseva",
   "marija_vasilevna_guseva_1919",
   "marija_vladimirovna_ladugina",
+  "markian_nikitich",
   "matrona_platonovna_ladugina",
   "matrona_vlasovna_ladugina",
   "mavra_dmitrievna_guseva",
@@ -307,6 +315,7 @@ persons = [
   "tatjana_makarovna_guseva",
   "tatjana_vasilevna_guseva",
   "timofej_ionovich_ladugin",
+  "uljan_ivanovich",
   "vasilij_adrianovich_gusev",
   "vasilij_andreevich_ladugin",
   "vasilij_andreevich_ladugin_2",

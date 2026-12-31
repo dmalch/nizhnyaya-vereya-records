@@ -1,5 +1,5 @@
 # ai: Нижняя Верея: какие записи — об одном человеке.
-from verso.ru.dsl.persons import Birth, Date, Death, Known, Name, Reject, mention, person
+from verso.ru.dsl.persons import Death, Known, Name, Reject, mention, person
 
 person("praskovja_savvatievna_guseva",
        mention("r1:Нижняя Верея/2800-1-14/1893/birth/f2/mother", "praskovja_savvatievna_guseva"),
@@ -67,16 +67,17 @@ person("aleksandr_semenovich_gusev_1891",
 # ai: Нижней Вереи 49 дворов плюс дополнение, и Ксенофонт во всём селе один, с тремя сыновьями
 # ai: (Григорий, Антон, Дмитрий). Другого Дмитрия Ксенофонтова, мальчика лет десяти, каким был бы
 # ai: человек 1847 года рождения, в сказке нет. После 1919-го Дмитрий в наших книгах не упоминается,
-# ai: другой записи о его смерти в них нет: возраст в метрике 1919 года — ошибка писца. Поэтому
-# ai: рождение взято по двум надёжным источникам, 1834–1836. Оговорка: сказка охватывает
-# ai: государственных крестьян; помещичьих дворов в Нижней Верее не видно.
+# ai: другой записи о его смерти в них нет: возраст в метрике 1919 года — ошибка писца. Оговорка: сказка
+# ai: охватывает государственных крестьян; помещичьих дворов в Нижней Верее не видно. Крещение найдено:
+# ai: родился 5 февраля 1836 года (Степаньково, № 7 м; сказка 1850 года называет 3 февраля), как и выходит по
+# ai: сказке 1857 года; прежняя граница «1834–1836» больше не нужна.
 person("dmitrij_ksenofontovich_gusev",
+       mention("r1:Нижняя Верея/556-106-600/1836/birth/m7/child", "dmitrij_ksenofontovich"),
        mention("r1:Нижняя Верея/301-5-787/1857/household/18/member14", "dmitrij_ksenofontovich_gusov"),
        mention("r1:Нижняя Верея/433-1-129/1897/household/17/member1", "dmitrij_ksenofontovich_gusev"),
        mention("r1:Нижняя Верея/431-2-714/1916/household/5/member1", "dmitrij_ksenofontovich_gusev"),
        mention("r1:Нижняя Верея/2800-1-15/1919/death/m1~окт/deceased", "dmitrij_ksenofontovich_gusev"),
-       name=Name(aliases=["Гусов"]),
-       fixed=[Birth(Date(1834, circa=True, range='between', end_year=1836, end_month=2, end_circa=True))])
+       name=Name(aliases=["Гусов"]))
 
 # ai: Глава семьи 3 в переписи 1897 года и двора в 1916-м (ГАВО 431-2-714 л.65). Смерть — по метрике
 # ai: 1917 года.

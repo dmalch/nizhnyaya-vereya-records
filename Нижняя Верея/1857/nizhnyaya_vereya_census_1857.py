@@ -25,7 +25,8 @@ census = census_records(
                     member(10, person("Прасковья", "Ермоніева"), CensusRole.WIFE, ref_member=9, age=25, comment="Семеона Ипполитова жена"),
                     member(11, person("Андрей"), CensusRole.SON, ref_member=9, age=4, birth_day=12, birth_month=Month.NOVEMBER, birth_year=1853, comment="Семеонов сын"),
                     member(12, person("Александръ"), CensusRole.SON, ref_member=9, age="1 год 8 мес", birth_day=15, birth_month=Month.FEBRUARY, birth_year=1856, comment="Семеонов сын"),
-                    member(13, person("Елизавета"), CensusRole.DAUGHTER, ref_member=9, age=5, comment="Семеона Ипполитова его же дочь")),
+                    member(13, person("Елизавета"), CensusRole.DAUGHTER, ref_member=9, age=5, comment="Семеона Ипполитова его же дочь"),
+                    reviewed=True),
           household("18",
                     member(1, person("Иванъ", "Полуектовъ", "Гусовъ"), CensusRole.HEAD, age="72 года 5 мес", previous_age=65),
                     member(2, person("Прасковья", "Панфилова"), CensusRole.WIFE, age=73),
@@ -61,12 +62,15 @@ census = census_records(
                     member(1, person("Алексѣй", "Никитинъ"), CensusRole.HEAD, age="55 года 5 мес", previous_age=48),
                     member(2, person("Кондратій"), CensusRole.SON, ref_member=1, age="23 года 6 мес", previous_age="16 лет 3 нед", comment="Алексея сын"),
                     member(3, person("Прасковья", "Николаева"), CensusRole.WIFE, ref_member=2, age=22, comment="Кондратия Алексеева жена"),
-                    member(4, person("Анна"), CensusRole.DAUGHTER, ref_member=2, age=3, comment="Кондратия Алексеева его же дочь"),
+                    member(4, person("Ольга"), CensusRole.DAUGHTER, ref_member=2, age=3, comment="Кондратия Алексеева его же дочь"),
                     member(5, person("Власъ"), CensusRole.SON, ref_member=1, age="22 года 5 мес", previous_age=15, comment="Алексея сын"),
                     member(6, person("Матрена", "Власова"), CensusRole.WIFE, ref_member=5, age=20, comment="Власа Алексеева жена"),
-                    member(7, person("Савватей", "Никитинъ"), CensusRole.BROTHER, ref_member=1, age="43 года 11 мес", previous_age="36 лет 6 мес", comment="Алексея Никитина брат"),
+                    member(7, person("Савватей", "Никитинъ"), CensusRole.BROTHER, ref_member=1, age="43 года 11 мес", previous_age="36½", comment="Алексея Никитина брат"),
                     member(8, person("Варвара", "Силантьева"), CensusRole.WIFE, ref_member=7, age=42, comment="Савватея Никитина вторая жена"),
-                    member(9, person("Василій"), CensusRole.SON, ref_member=7, age="19 лет 5 мес", previous_age=12, comment="Савватея Никитина сын от первой жены"),
+                    # ai: Сынъ отъ первой жены, поэтому мать — № 15, а не Варвара
+                    member(9, person("Василій"), CensusRole.SON, ref_member=7, age="19 лет 5 мес", previous_age=12,
+                           secondary_role=CensusRole.SON, secondary_ref_member=15,
+                           comment="Савватея Никитина сын от первой жены"),
                     member(10, person("Татьяна", "Евстратова"), CensusRole.WIFE, ref_member=9, age=19, comment="Василия Савватеева жена"),
                     member(11, person("Леонтій"), CensusRole.SON, ref_member=7, age="14 лет 4 мес", previous_age="6 лет 11 мес", comment="Савватея Никитина сын от второй жены"),
                     member(12, person("Осипъ"), CensusRole.SON, ref_member=7, age=11, previous_age="3 года 7 мес", comment="Савватея Никитина сын от второй жены"),
@@ -74,7 +78,12 @@ census = census_records(
                     # ai: «его же дочери отъ второй жены: Марья — 6, Прасковья — 1 недѣли». Итог страницы
                     # ai: «женскаго пола на лицо 9» сходится только с ними.
                     member(13, person("Марья"), CensusRole.DAUGHTER, ref_member=7, age=6, comment="Савватея Никитина дочь от второй жены"),
-                    member(14, person("Прасковья"), CensusRole.DAUGHTER, ref_member=7, age="1 неделя", comment="Савватея Никитина дочь от второй жены")),
+                    member(14, person("Прасковья"), CensusRole.DAUGHTER, ref_member=7, age="1 неделя", comment="Савватея Никитина дочь от второй жены"),
+                    # ai: Первая жена Савватея. Въ сказкѣ ея нѣтъ, сказано только «сынъ отъ первой жены»; имя — по
+                    # ai: вѣнчанію 1830 г. (№ 3) и сказкѣ 1834 г. (семья 33). Возстановлена ради матери Василія.
+                    member(15, person("Татьяна", "Алексѣева"), CensusRole.WIFE, ref_member=7, hidden=True,
+                           comment="Отсутствует в РС 1857; первая жена Савватея и мать Василия, имя — по венчанию 1830 года и сказке 1834 года"),
+                    reviewed=True),
           ),
     record_day=6,
     record_month=Month.NOVEMBER,
@@ -84,6 +93,6 @@ census = census_records(
         status_female=GOSUDARSTVENNYJ_PEASANT_FEMALE,
     ),
     # ai: 05.10.2026: дворы сверены со сканом при чтении всей сказки (три пропуска и две цифры
-    # ai: исправлены), но ждут вычитки в Verso; на Geni остаются по храповику.
+    # ai: исправлены). Дворы 17 и 35 вычитаны владельцем 30.12.2026; остальные ждут вычитки в Verso, на Geni — по храповику.
     reviewed=False,
 )

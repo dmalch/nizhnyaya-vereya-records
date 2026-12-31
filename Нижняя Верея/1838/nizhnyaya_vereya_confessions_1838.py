@@ -1,7 +1,8 @@
 from verso.ru.dsl import (CONFESSION_LIST, CensusRole, RecordDefaults, census_records, household,
                           member, page, person)
 from verso.ru.dsl.marital_status import SINGLE, WIDOW, WIDOWER
-from verso.ru.dsl.statuses import ECON_PEASANT_FEMALE, ECON_PEASANT_MALE, SOLDIER_WIFE
+from verso.ru.dsl.statuses import (ECON_PEASANT_FEMALE, ECON_PEASANT_GIRL, ECON_PEASANT_MALE,
+                                   SOLDIER_WIFE)
 
 # ai: Исповедная ведомость Успенской церкви с. ШИМОРСКОГО за 1838 г., часть 1 — раздел
 # ai: «Экономическаго вѣдомства деревни Нижней Вѣри крестьяне», дворы 314–349 (36 дворовъ,
@@ -19,22 +20,24 @@ from verso.ru.dsl.statuses import ECON_PEASANT_FEMALE, ECON_PEASANT_MALE, SOLDIE
 # ai: (314 «Савельевы», 315 «Осиповы», 318 «Никитины», 319 «Іоновы»).
 # ai:
 # ai: Имена и возрасты 19 дворовъ и солдатокъ и два имени двора 338 исправлены по вычитке владельца 26.12.2026.
+# ai: Дворы 314–316 вычитаны владельцем 30.12.2026.
 
 census = census_records(
     "ГАВО", "556", "107", "246", "Нижняя Верея", 1838,
     *page("590",
           household("314",
-                    member(1, person("Степанида", "Иванова"), CensusRole.HEAD, age=56, marital_status=WIDOW, source_number=1507),
+                    member(1, person("Стефанида", "Иванова"), CensusRole.HEAD, age=56, marital_status=WIDOW, source_number=1507),
                     member(2, person("Симеонъ", "Савельевъ"), CensusRole.SON, age=36,
                            comment="отчество братьев — скобкой «Савельевы»", source_number=1444),
-                    member(3, person("Иванъ", "Савельевъ"), CensusRole.SON, age=18, source_number=1445),
-                    member(4, person("Ѳеодосья", "Михайлова"), CensusRole.WIFE, ref_member=2, age=34, source_number=1508),
+                    member(3, person("Иванъ", "Савельевъ"), CensusRole.SON, 1, age=18, source_number=1445),
+                    member(4, person("Ѳедосья", "Михайлова"), CensusRole.WIFE, ref_member=2, age=34, source_number=1508),
                     member(5, person("Епимахъ"), CensusRole.SON, ref_member=2, age=16, source_number=1446),
                     member(6, person("Ирина"), CensusRole.DAUGHTER, ref_member=2, age=10, source_number=1509),
                     member(7, person("Ѳеофилактъ"), CensusRole.SON, ref_member=2, age=7, source_number=1447),
                     member(8, person("Мавра"), CensusRole.DAUGHTER, ref_member=2, age=1, source_number=1510),
                     member(9, person("Акилина", "Михайлова", status=SOLDIER_WIFE), None, age=43,
                            comment="«Салдатка Акилина Михайлова»; родство не указано", source_number=1511),
+                    reviewed=True,
                     ),
           household("315",
                     member(1, person("Матрона", "Родіонова"), CensusRole.HEAD, age=53, marital_status=WIDOW, source_number=1512),
@@ -43,8 +46,9 @@ census = census_records(
                     member(3, person("Григорій", "Осиповъ"), CensusRole.SON, age=15, source_number=1449),
                     member(4, person("Никита", "Осиповъ"), CensusRole.SON, age=12, source_number=1450),
                     member(5, person("Авдотья", "Симонова"), CensusRole.WIFE, ref_member=2, age=33, source_number=1513),
-                    member(6, person("Степанида"), CensusRole.DAUGHTER, ref_member=2, age=12, source_number=1514),
-                    member(7, person("Соѳья"), CensusRole.DAUGHTER, ref_member=2, age="1 год 8 мес", source_number=1515),
+                    member(6, person("Стефанида"), CensusRole.DAUGHTER, ref_member=2, age=12, source_number=1514),
+                    member(7, person("Софья"), CensusRole.DAUGHTER, ref_member=2, age="1 год 8 мес", source_number=1515),
+                    reviewed=True,
                     ),
           household("316",
                     member(1, person("Никита", "Яковлевъ"), CensusRole.HEAD, age=41, source_number=1451),
@@ -52,13 +56,14 @@ census = census_records(
                     member(3, person("Маркіанъ"), CensusRole.SON, age=22, source_number=1452),
                     member(4, person("Никонъ"), CensusRole.SON, age=19, source_number=1453),
                     member(5, person("Офимья"), CensusRole.DAUGHTER, age=13, source_number=1517),
-                    member(6, person("Евфросинія"), CensusRole.DAUGHTER, age=10, source_number=1518),
+                    member(6, person("Евфросинья"), CensusRole.DAUGHTER, age=10, source_number=1518),
                     member(7, person("Офимья"), CensusRole.DAUGHTER, age=7,
                            comment="вторая «Офимья» в том же дворе — так в подлиннике", source_number=1519),
                     member(8, person("Дарья"), CensusRole.DAUGHTER, age=4, source_number=1520),
-                    member(9, person("Матрона", "Сергѣева"), CensusRole.WIFE, ref_member=3, age=21, source_number=1521),
-                    member(10, person("Мавра", "Яковлева"), CensusRole.SISTER, age=45,
+                    member(9, person("Матрона", "Сергева"), CensusRole.WIFE, ref_member=3, age=21, source_number=1521),
+                    member(10, person("Мавра", "Яковлева", status=ECON_PEASANT_GIRL), CensusRole.SISTER, age=45,
                            comment="«дѣвка Мавра Яковлева» — по отчеству сестра хозяина, родство не написано", source_number=1522),
+                    reviewed=True,
                     ),
           household("317",
                     member(1, person("Степанъ", "Михѣевъ"), CensusRole.HEAD, age=34, source_number=1454),

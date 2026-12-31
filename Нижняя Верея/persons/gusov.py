@@ -38,20 +38,22 @@ person("praskovja_pamfilovna_guseva",
 # ai: Сын Ивана Полуектова и Прасковьи Панфиловой, крещён 26 января 1806 года. В сказке 1816 года ему 8
 # ai: лет, 1834-го — 26, 1857-го — 49, то есть по сказкам он р. около 1808. Другого Ксенофонта у этих родителей
 # ai: в прочитанных книгах нет; метрики 1807–1809 годов не прочитаны. Венчан в январе 1821 года с Соломеей
-# ai: Максимовой, она же мать Авдотьи (1834) и его жена в 1857-м. По крещению жениху 15 лет.
+# ai: Максимовой, она же мать Авдотьи (1834) и Дмитрия (1836) и его жена в 1857-м. По крещению жениху 15 лет.
 person("ksenofont_ivanovich_gusev",
        mention("r1:Нижняя Верея/556-106-208/1806/birth/m4/child", "ksenofont_ivanovich"),
        mention("r1:Нижняя Верея/301-5-371/1816/household/18/member3", "ksenofont_ivanovich"),
        mention("r1:Нижняя Верея/301-5-495/1834/household/18/member3", "ksenofont_ivanovich"),
        mention("r1:Нижняя Верея/556-106-416/1821/marriage/2/groom", "ksenofont_ivanovich"),
        mention("r1:Нижняя Верея/556-106-573/1834/birth/f14/father", "ksenofont_ivanovich"),
+       mention("r1:Нижняя Верея/556-106-600/1836/birth/m7/father", "ksenofont_ivanovich"),
        mention("r1:Нижняя Верея/301-5-787/1857/household/18/member3", "ksenofont_ivanovich_gusov"))
 
-# ai: Жена Ксенофонта Иванова: невеста 1821 года, девица из Коннова, мать Авдотьи (1834); в сказке 1834 года
+# ai: Жена Ксенофонта Иванова: невеста 1821 года, девица из Коннова, мать Авдотьи (1834) и Дмитрия (1836); в сказке 1834 года
 # ai: ей 28 лет, в сказке 1857-го — 51 год, то есть в год венчания около 15 лет.
 person("salomeja_maksimovna_guseva",
        mention("r1:Нижняя Верея/556-106-416/1821/marriage/2/bride", "salomeja_maksimovna"),
        mention("r1:Нижняя Верея/556-106-573/1834/birth/f14/mother", "salomeja_maksimovna"),
+       mention("r1:Нижняя Верея/556-106-600/1836/birth/m7/mother", "salomeja_maksimovna"),
        mention("r1:Нижняя Верея/301-5-495/1834/household/18/member11", "salomeja"),
        mention("r1:Нижняя Верея/301-5-787/1857/household/18/member4", "salomeja_maksimovna_gusova"))
 
@@ -74,11 +76,13 @@ person("fedor_ivanovich_gusev_1815",
 # ai: р. около 1804. Венчан в феврале 1819 года с Аксиньей Леонтьевой, она же его жена в 1857-м. По
 # ai: сказкам жениху выходит 14–15 лет, но имя, отчество и жена сходятся, а другого Ипполита Ефимова в
 # ai: прочитанных книгах деревни нет. Отец Григория (1824) и Марьи (1834), мать та же Аксинья.
+# ai: Крёстный Дмитрия (1836), сына своего двоюродного племянника Ксенофонта Иванова.
 person("ippolit_efimovich_gusev",
        mention("r1:Нижняя Верея/301-5-371/1816/household/16/member2", "ippolit_efimovich"),
        mention("r1:Нижняя Верея/556-106-390/1819/marriage/5/groom", "ippolit_efimovich"),
        mention("r1:Нижняя Верея/556-106-453/1824/birth/m2/father", "ippolit_efimovich"),
        mention("r1:Нижняя Верея/556-106-573/1834/birth/f23/father", "ippolit_efimovich"),
+       mention("r1:Нижняя Верея/556-106-600/1836/birth/m7/godfather", "ippolit_efimovich"),
        mention("r1:Нижняя Верея/301-5-495/1834/household/16/member2", "ippolit_efimovich"),
        mention("r1:Нижняя Верея/301-5-787/1857/household/17/member1", "ippolit_efimovich_gusov"))
 

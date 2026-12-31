@@ -35,7 +35,8 @@ census = census_records(
                     member(7, person("Анна"), CensusRole.DAUGHTER, ref_member=3, age=5, source_number=1801),
                     member(8, person("Марья"), CensusRole.DAUGHTER, ref_member=3, age=1, source_number=1802),
                     # ai: ⚠ «Прасковья Гера[си]мова» (4.5×), а РС-10 1857 г. зовёт её «Прасковья Ермоніева».
-                    # ai: Возраст сходится (23 ⇒ 25 в РС-10), отчество — нет; одно из двух чтений перечитать
+                    # ai: Возраст сходится (23 ⇒ 25 в РС-10), отчество — нет: обе сказки (1850, 1857) пишут «Ермоніева»,
+                    # ai: МК 1859 (№ 18 ж) — «Герасимова»
                     member(9, person("Прасковья", "Герасимова"), CensusRole.WIFE, ref_member=4, age=23, source_number=1803),
                     # ai: род. 12.11.1853 по РС-10
                     member(10, person("Андрей"), CensusRole.SON, ref_member=4, age=2, source_number=1561),
@@ -124,7 +125,8 @@ census = census_records(
                     member(1, person("Савватій", "Никитинъ"), CensusRole.HEAD, age=41, source_number=1642),
                     member(2, person("Варвара", "Силина"), CensusRole.WIFE, age=37, source_number=1905),
                     # ai: «дѣти ихъ», но по РС-10 1857 г. Василій — «отъ первой жены» (Татьяны Алексѣевой)
-                    member(3, person("Василій"), CensusRole.SON, age=17, source_number=1643),
+                    member(3, person("Василій"), CensusRole.SON, age=17, source_number=1643,
+                           secondary_role=CensusRole.SON, secondary_ref_member=13),
                     # ai: Леонтій 10 ⇒ ок. 1845 (РС-10: 14 л. 4 мѣс. ⇒ 1843; погребеніе 1919: 80 л. ⇒ 1839)
                     member(4, person("Леонтій"), CensusRole.SON, age=10, source_number=1644),
                     member(5, person("Іосифъ"), CensusRole.SON, age=8, source_number=1645),
@@ -140,6 +142,10 @@ census = census_records(
                     # ai: он в рекрутахъ, — догадка, не вывод
                     member(12, person("Авдотья", "Иванова", status=SOLDIER_WIFE), CensusRole.LODGER, ref_member=1,
                            age=32, source_number=1909),
+                    # ai: Первая жена Савватія. Въ росписи ея нѣтъ, дѣти названы общими; имя — по вѣнчанію 1830 г. (№ 3)
+                    # ai: и ИР 1838 г. (дворъ 346). Возстановлена ради матери Василія: по РС-9 и РС-10 онъ «отъ первой жены».
+                    member(13, person("Татьяна", "Алексѣева"), CensusRole.WIFE, ref_member=1, hidden=True,
+                           comment="Отсутствует в ИР 1855; первая жена Савватея и мать Василия, имя — по венчанию 1830 года"),
                     ),
           ),
     record_day=12,

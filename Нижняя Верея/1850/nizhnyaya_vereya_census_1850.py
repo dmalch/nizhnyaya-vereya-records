@@ -72,6 +72,7 @@ census = census_records(
                     member(5, person("Савватей", "Никитинъ"), CensusRole.BROTHER, ref_member=1,
                            previous_age="20½", age="36½"),
                     member(6, person("Василій"), CensusRole.SON, ref_member=5, age=12,
+                           secondary_role=CensusRole.SON, secondary_ref_member=11,
                            birth_day=14, birth_month=Month.MAY, birth_year=1838, comment="от 1-й жены"),
                     member(7, person("Леонтій"), CensusRole.SON, ref_member=5, age="6 лет 11 мес",
                            birth_day=15, birth_month=Month.JUNE, birth_year=1843, comment="от 2-й жены"),
@@ -80,6 +81,10 @@ census = census_records(
                     # ai: женская страница л. 433
                     member(9, person("Наталья"), CensusRole.DAUGHTER, ref_member=1, age=9),
                     member(10, person("Варвара", "Силантьева"), CensusRole.WIFE, ref_member=5, age=35),
+                    # ai: Первая жена Савватея. Въ сказкѣ ея нѣтъ, сказано только «отъ 1-й жены»; имя — по вѣнчанію
+                    # ai: 1830 г. (№ 3) и ИР 1838 г. (дворъ 346). Возстановлена ради матери Василія.
+                    member(11, person("Татьяна", "Алексѣева"), CensusRole.WIFE, ref_member=5, hidden=True,
+                           comment="Отсутствует в РС 1850; первая жена Савватея и мать Василия, имя — по венчанию 1830 года"),
                     ),
           ),
     record_day=7,
