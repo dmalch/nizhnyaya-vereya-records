@@ -1,18 +1,15 @@
 from verso.ru.dsl import (Gender, Month, RecordDefaults, Relationship, death, death_month,
                           death_records, page, person, relative)
-from verso.ru.dsl.causes_of_death import DIARRHEA, PLEURISY, SMALLPOX, SUFFOCATION
+from verso.ru.dsl.causes_of_death import PLEURISY, SMALLPOX, SUFFOCATION
 from verso.ru.dsl.statuses import KAZENNYJ_PEASANT_FEMALE, KAZENNYJ_PEASANT_MALE, SOLDIER_WIFE
 
 # ai: Метрическая книга Успенской церкви с. ШИМОРСКОГО за 1839 г., часть третья — погребения
 # ai: «Казеннаго вѣдомства деревни Нижней Верьи». **ГАВО ф. 556 оп. 106 д. 635, лл. 502об–514об**
-# ai: (альбом «Шиморское 1839 (ГАВО 556-106-635)»). Итог книги: умерло 58 м / 29 ж.
+# ai: (альбом «Шиморское 1839 (ГАВО 556-106-635)»). Итог книги (л. 514об): умерло 90 м / 82 ж.
 # ai:
-# ai: Прочитана вся часть третья. Не вынесены: ч. 3 № 73 ж (21/23 сентября, «онаго вѣдомства и
-# ai: деревни», т. е. НВ) — имя отца и умершей не прочитаны; и запись между № 88 и № 89 м (ноябрь,
-# ai: без номера и даты): «Казеннаго вѣдомства деревни Нижней Верьи крестьянинъ Максимъ Григорьевъ
-# ai: Ко…?», 67 л., отъ удушья — см. `../ARCHIVES.md`.
+# ai: Прочитана вся часть третья.
 # ai:
-# ai: reviewed=False: прочитано при 1.2–2.6×; спорное — в комментариях.
+# ai: Вычитано владельцем 31.12.2026, кроме № 73 ж, № 82 ж и № 88 м: их вынес ИИ позже, ждут вычитки.
 
 DEFAULTS = RecordDefaults(residence="Нижняя Верея", status_male=KAZENNYJ_PEASANT_MALE,
                           status_female=KAZENNYJ_PEASANT_FEMALE)
@@ -23,10 +20,10 @@ nizhnyaya_vereya_deaths_1839 = death_records(
     *page("502об",
           *death_month(Month.JANUARY,
                        # ai: 🔴🔴 «Меленковской округи казеннаго вѣдомства деревни Нижней Верьи Солдатки **Варвары
-                       # ai: Силантьевой** сынъ незаконнорожденный младенецъ Павелъ», 17 дней, отъ колотья. Варвара
+                       # ai: Силантьевой** сынъ младенецъ Павелъ», 17 дней, отъ колотья. Варвара
                        # ai: Силантьева — вторая жена Савватея Никитина по РС-10 1857 г. (двор 35, 42 г. ⇒ ок.
                        # ai: 1815): в 1839 г. она **солдатка**, то есть замужем за рекрутом прежде Савватея.
-                       # ai: Отчество указывает на «Силана Аврамова» (МК 1837 № 142 м, 1839 № 107 ж) — не доказано
+                       # ai: Сила Абрамовъ (МК 1837 № 142 м, 1839 № 107 ж) по возрасту ей, скорее всего, не отец
                        death(1, Gender.MALE, 1, 3,
                              deceased=person("Павелъ"),
                              age="17 дней",
@@ -36,11 +33,11 @@ nizhnyaya_vereya_deaths_1839 = death_records(
           ),
     *page("505об",
           *death_month(Month.FEBRUARY,
-                       # ai: ⚠ Отчество отца «Авдѣевъ?» прочитано неуверенно
+                       # ai: В ИР 1838 (двор 335) у Герасима, сына Авдея Иванова, дочь Анна 3 мес
                        death(12, Gender.FEMALE, 22, 24,
                              deceased=person("Анна"),
                              age=1,
-                             relatives=[relative(person("Герасимъ", "Авдѣевъ"), Relationship.FATHER)],
+                             relatives=[relative(person("Герасимъ", "Авдевъ"), Relationship.FATHER)],
                              cause_of_death=PLEURISY),
                        ),
           ),
@@ -49,37 +46,62 @@ nizhnyaya_vereya_deaths_1839 = death_records(
                        death(26, Gender.MALE, 14, 16,
                              deceased=person("Семенъ", "Григорьевъ"),
                              age=67,
-                             cause_of_death=SUFFOCATION),
+                             cause_of_death="желтуха"),
                        ),
           ),
     *page("511об",
-          *death_month(Month.JUNE,
+          *death_month(Month.JULY,
                        death(67, Gender.MALE, 12, 14,
                              deceased=person("Трофимъ"),
                              age=2,
-                             relatives=[relative(person("Ѳедоръ", "Ѳедоровъ"), Relationship.FATHER)],
+                             relatives=[relative(person("Ѳедотъ", "Ѳедоровъ"), Relationship.FATHER)],
                              cause_of_death=SMALLPOX),
                        ),
           ),
     *page("512об",
           *death_month(Month.SEPTEMBER,
-                       # ai: ⚠ Имя отца («Ки…ій/Каллиникъ?») не прочитано; отчество — «Игнатьевъ»
+                       # ai: В ИР 1838 (двор 328) у Калинника, сына Пимена Степанова, дочь Васса 3 лет
                        death(72, Gender.FEMALE, 21, 23,
                              deceased=person("Васса"),
                              age=4,
-                             cause_of_death=SMALLPOX,
-                             comment="«крестьянина Ки…я Игнатьева дочь» — имя отца не прочитано"),
+                             relatives=[relative(person("Калина", "Пиминовъ"), Relationship.FATHER)],
+                             cause_of_death=SMALLPOX),
+                       # ai: «Онаго вѣдомства и деревни крестьянина Ипполита Ефимова дочь Ѳедосья»; «онаго» — казеннаго, деревня —
+                       # ai: Нижняя Верея, как в № 72. Возраст в книге не проставлен. В ИР 1838 (двор 331) Ѳедосьи у Ипполита
+                       # ai: Ефимова нет. Чтение ИИ 31.12.2026
+                       death(73, Gender.FEMALE, 21, 23,
+                             deceased=person("Ѳедосья"),
+                             relatives=[relative(person("Ипполитъ", "Ефимовъ"), Relationship.FATHER)],
+                             cause_of_death=PLEURISY,
+                             reviewed=False),
                        ),
           ),
     *page("513об",
           *death_month(Month.OCTOBER,
                        death(84, Gender.MALE, 15, 17,
                              deceased=person("Иванъ"),
-                             age="полгода",
-                             relatives=[relative(person("Илья", "Яковлевъ"), Relationship.FATHER)],
-                             cause_of_death=DIARRHEA),
+                             age="½",
+                             relatives=[relative(person("Климъ", "Яковлевъ"), Relationship.FATHER)],
+                             cause_of_death=PLEURISY),
+                       # ai: «Казеннаго вѣдомства деревни Нижней Верьи крестьянина Емельяна Анисимова жена Авдотья Ильина». В ИР
+                       # ai: 1838 — двор 322, жена Емельяна Анисимова. Чтение ИИ 31.12.2026
+                       death(82, Gender.FEMALE, 26, 28,
+                             deceased=person("Авдотья", "Ильина"),
+                             age=40,
+                             relatives=[relative(person("Емельянъ", "Анисимовъ"), Relationship.HUSBAND)],
+                             cause_of_death=PLEURISY,
+                             reviewed=False),
+                       ),
+          *death_month(Month.NOVEMBER,
+                       # ai: «Казеннаго вѣдомства деревни Нижней Верьи крестьянинъ Максимъ Григорьевъ холостъ». В ИР 1838
+                       # ai: (двор 334) он брат Симеона Григорьева, 66 лет, тоже «холостъ». Чтение ИИ 31.12.2026
+                       death(88, Gender.MALE, 23, 25,
+                             deceased=person("Максимъ", "Григорьевъ"),
+                             age=67,
+                             cause_of_death=SUFFOCATION,
+                             comment="«Холостъ»",
+                             reviewed=False),
                        ),
           ),
     defaults=DEFAULTS,
-    reviewed=False,
 )

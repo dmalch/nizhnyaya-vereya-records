@@ -45,7 +45,7 @@
 Нужны Python 3.14 и, лучше, [uv](https://docs.astral.sh/uv/).
 
 ```bash
-make bootstrap   # .venv и verso v0.1.104
+make bootstrap   # .venv и verso v0.1.105
 make check       # линтер DSL и выгрузка записей в JSON (records/)
 ```
 

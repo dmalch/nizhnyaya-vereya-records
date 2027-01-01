@@ -23,7 +23,8 @@ person("ivan_fedorovich_gusev_1833",
        mention("r1:Нижняя Верея/301-5-495/1834/household/18/member8", "ivan_fedorovich"),
        mention("r1:Нижняя Верея/301-5-787/1857/household/18/member17", "ivan_fedorovich"),
        mention("r1:Нижняя Верея/433-1-129/1897/household/11/member1", "ivan_fedorovich_gusev"),
-       mention("r1:Нижняя Верея/2800-1-14/1912/death/m1/deceased", "ivan_fedorovich_gusev"))
+       mention("r1:Нижняя Верея/2800-1-14/1912/death/m1/deceased", "ivan_fedorovich_gusev"),
+       mention("r1:Нижняя Верея/556-107-246/1838/household/332/member10", "ivan_fedorovich"))
 
 # ai: Жена Ивана Фёдоровича (выше): 22 года в сказке 1857 года (семья 18, № 18), 62 — в переписи
 # ai: 1897 года (семья 11, № 2).
@@ -77,6 +78,7 @@ person("dmitrij_ksenofontovich_gusev",
        mention("r1:Нижняя Верея/433-1-129/1897/household/17/member1", "dmitrij_ksenofontovich_gusev"),
        mention("r1:Нижняя Верея/431-2-714/1916/household/5/member1", "dmitrij_ksenofontovich_gusev"),
        mention("r1:Нижняя Верея/2800-1-15/1919/death/m1~окт/deceased", "dmitrij_ksenofontovich_gusev"),
+       mention("r1:Нижняя Верея/556-107-246/1838/household/332/member8", "dmitrij_ksenofontovich"),
        name=Name(aliases=["Гусов"]))
 
 # ai: Глава семьи 3 в переписи 1897 года и двора в 1916-м (ГАВО 431-2-714 л.65). Смерть — по метрике
@@ -181,6 +183,7 @@ person("semen_ippolitovich_gusev",
        mention("r1:Нижняя Верея/2800-1-14/1893/birth/f6/father", "semen_ippolitovich_gusev"),
        mention("r1:Нижняя Верея/2800-1-14/1895/birth/f6/father", "semen_ippolitovich_gusev"),
        mention("r1:Нижняя Верея/433-1-129/1897/household/2/member1", "semen_ippolitovich_gusev"),
+       mention("r1:Нижняя Верея/556-107-246/1838/household/331/member5", "semen_ippolitovich"),
        name=Name(aliases=["Гусов"]))
 
 person("alek_filippovna_guseva",

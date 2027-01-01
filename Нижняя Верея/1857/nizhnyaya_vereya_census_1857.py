@@ -25,8 +25,7 @@ census = census_records(
                     member(10, person("Прасковья", "Ермоніева"), CensusRole.WIFE, ref_member=9, age=25, comment="Семеона Ипполитова жена"),
                     member(11, person("Андрей"), CensusRole.SON, ref_member=9, age=4, birth_day=12, birth_month=Month.NOVEMBER, birth_year=1853, comment="Семеонов сын"),
                     member(12, person("Александръ"), CensusRole.SON, ref_member=9, age="1 год 8 мес", birth_day=15, birth_month=Month.FEBRUARY, birth_year=1856, comment="Семеонов сын"),
-                    member(13, person("Елизавета"), CensusRole.DAUGHTER, ref_member=9, age=5, comment="Семеона Ипполитова его же дочь"),
-                    reviewed=True),
+                    member(13, person("Елизавета"), CensusRole.DAUGHTER, ref_member=9, age=5, comment="Семеона Ипполитова его же дочь")),
           household("18",
                     member(1, person("Иванъ", "Полуектовъ", "Гусовъ"), CensusRole.HEAD, age="72 года 5 мес", previous_age=65),
                     member(2, person("Прасковья", "Панфилова"), CensusRole.WIFE, age=73),
@@ -34,7 +33,7 @@ census = census_records(
                     member(4, person("Соломѣя", "Максимова"), CensusRole.WIFE, ref_member=3, age=51, comment="Ксенофонта Иванова жена"),
                     member(5, person("Григорій"), CensusRole.SON, ref_member=3, age="34 года 5 мес", previous_age=27, comment="Ксенофонтов сын"),
                     member(6, person("Варвара", "Ѳедорова"), CensusRole.WIFE, ref_member=5, age=34, comment="Григорья Ксенофонтова жена"),
-                    member(7, person("Филиппъ"), CensusRole.SON, ref_member=5, age="13 лет 11 мес", previous_age="6 лет 6 мес", comment="Григорьев сын"),
+                    member(7, person("Филиппъ"), CensusRole.SON, ref_member=5, age="13 лет 11 мес", previous_age="6½", comment="Григорьев сын"),
                     member(8, person("Ѳедоръ"), CensusRole.SON, ref_member=5, age="6 лет 5 мес", birth_day=26, birth_month=Month.MAY, birth_year=1851, comment="Григорьев сын"),
                     member(9, person("Василій"), CensusRole.SON, ref_member=5, age="6 мес", birth_day=11, birth_month=Month.APRIL, birth_year=1857, comment="Григорьев сын"),
                     member(10, person("Наталья"), CensusRole.DAUGHTER, ref_member=5, age=11, comment="Григорья Ксенофонтова его же дочь"),
@@ -45,7 +44,7 @@ census = census_records(
                     member(15, person("Февронья", "Афанасьева"), CensusRole.WIFE, ref_member=14, age=22, comment="Дмитрия Ксенофонтова жена"),
                     member(16, person("Алексѣй"), CensusRole.SON, ref_member=14, age="1 год 7 мес", birth_day=6, birth_month=Month.MARCH, birth_year=1856, comment="Дмитриев сын"),
                     member(17, person("Иванъ", "Ѳедоровъ"), CensusRole.GRANDSON, parent_member=21, age="23 лет 9 мес", previous_age="16 лет 4 мес", comment="Ивана Полуектова внук"),
-                    member(18, person("Мавра", "Димитріева"), CensusRole.WIFE, ref_member=17, age=22, comment="Ивана Федорова жена"),
+                    member(18, person("Мавра", "Дмитріева"), CensusRole.WIFE, ref_member=17, age=22, comment="Ивана Федорова жена"),
                     member(19, person("Василій"), CensusRole.SON, ref_member=17, age="7 мес", birth_day=3, birth_month=Month.MARCH, birth_year=1857, comment="Ивана Федорова сын"),
                     # ai: Пропущена при первом вводе; вписана 05.10.2026 по скану (кадр 719, женская сторона):
                     # ai: «Ивана Ѳедорова мать Марья Авдѣева — 43». Итог страницы «женскаго пола на лицо 6»
@@ -82,8 +81,7 @@ census = census_records(
                     # ai: Первая жена Савватея. Въ сказкѣ ея нѣтъ, сказано только «сынъ отъ первой жены»; имя — по
                     # ai: вѣнчанію 1830 г. (№ 3) и сказкѣ 1834 г. (семья 33). Возстановлена ради матери Василія.
                     member(15, person("Татьяна", "Алексѣева"), CensusRole.WIFE, ref_member=7, hidden=True,
-                           comment="Отсутствует в РС 1857; первая жена Савватея и мать Василия, имя — по венчанию 1830 года и сказке 1834 года"),
-                    reviewed=True),
+                           comment="Отсутствует в РС 1857; первая жена Савватея и мать Василия, имя — по венчанию 1830 года и сказке 1834 года")),
           ),
     record_day=6,
     record_month=Month.NOVEMBER,
@@ -92,7 +90,6 @@ census = census_records(
         status_male=GOSUDARSTVENNYJ_PEASANT_MALE,
         status_female=GOSUDARSTVENNYJ_PEASANT_FEMALE,
     ),
-    # ai: 05.10.2026: дворы сверены со сканом при чтении всей сказки (три пропуска и две цифры
-    # ai: исправлены). Дворы 17 и 35 вычитаны владельцем 30.12.2026; остальные ждут вычитки в Verso, на Geni — по храповику.
-    reviewed=False,
+    # ai: 05.10.2026: дворы сверены со сканом при чтении всей сказки (три пропуска и две цифры исправлены).
+    # ai: Дворы 17 и 35 вычитаны владельцем 30.12.2026, двор 18 — 31.12.2026.
 )

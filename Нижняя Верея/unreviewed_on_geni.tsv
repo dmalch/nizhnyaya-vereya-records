@@ -3,7 +3,6 @@
 # или изменённая без вычитки — держится. Строки только убывают: «Вычитано» в Verso
 # и `make review-ratchet-prune` их вычёркивают; руками сюда не добавлять.
 # файл	отпечаток	запись
-1857/nizhnyaya_vereya_census_1857.py	3a600f2f9e35d51c	household 18, л. 717об-718
 1892/nizhnyaya_vereya_births_1892.py	3e2683a7543cce7b	birth 1 ж, л. 1
 1892/nizhnyaya_vereya_births_1892.py	820f36ccfd44aa74	birth 2 ж, л. 2
 1892/nizhnyaya_vereya_births_1892.py	3207ad05ed5ecd8b	birth 3 м, л. 2
